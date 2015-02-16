@@ -7,7 +7,7 @@ But the growing volume has made the system somewhat immobile. Yet Elexis has a f
 
 This project, while being primarily a hobby of me, the original Elexis founder, to learn something new, tries to address some of the issues I'm finding a bit tedious. At this time, I don't know wether this will lead somewhere, but, well, here are the tasks:
 
- * create a [user interface|UI] based on modern techniques, which should be usable with PC's as well as with mobile devices.
+ * create a [[user interface|UI]] based on modern techniques, which should be usable with PC's as well as with mobile devices.
 * make the system faster and more responsive
 * create a user concept that allows sharing of well defined extracts of the contained sensitive data in a secure manner.
 * migrate to a modern distributed noSQL-Database.
