@@ -35,7 +35,7 @@ Fortunately there is help. You don't have to code everything by yourself. There 
 
 #### General toolbox: [jQuery](http://jquery.com)
 
-Most programs written in JavaScript, make use of jQuery. It ist difficult to program something like 
+Most programs written in JavaScript, make use of jQuery. It ist cumbersome to program something like 
 
      $("#myhtmlsomething').getVal()
      $(".somecssclass").putVal("anything")
