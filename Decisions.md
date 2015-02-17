@@ -33,11 +33,15 @@ Fortunately there is help. You don't have to code everything by yourself. There 
 
 #### General toolbox: [jQuery](http://jquery.com)
 
-Most of programs written in JavaScript, make use of jQuery. It ist difficult to program something like 
+Most programs written in JavaScript, make use of jQuery. It ist difficult to program something like 
 
      $("#myhtmlsomething').getVal()
      $(".somecssclass").putVal("anything")
 
 without jQuery. Of course, it must be possible. But, since jQuery exists, why should I try to find out?
 
+#### UI design: [Twitter Bootstrap](http://getbootstrap.com)
 
+Having said, that we want to support as many platforms as possible, we have to consider everything from phone to big screen. Well, it's quite tedious to create user interfaces for all possible sizes. Except if you use Twitter bootstrap for this task.
+
+#### 
