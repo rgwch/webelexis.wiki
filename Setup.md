@@ -11,6 +11,6 @@
 * A working and Running Elexis Server, either Mysql or PostgreSQL based.
 
 ---
-find the langs.properties in your vert cont-directory and change the line starting with "scala" to:
+find the langs.properties file in your vert.x cont-directory and change the line starting with "scala" to:
 
     scala=io.vertx~lang-scala_2.10~1.1.0-M1:org.vertx.scala.platform.impl.ScalaVerticleFactory
