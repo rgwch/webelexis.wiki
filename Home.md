@@ -17,6 +17,6 @@ This project, while being primarily a hobby of me, the original Elexis founder, 
 
 * Allow a soft migration. The user should be able to use the legacy system in parallel.
 
-
+Well, of course nothing of these ideas exists now and probably not all of these will survive until the final product. AT the beginning, we have to make some [[Decisions|Decisions]].
 
 
