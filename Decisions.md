@@ -6,6 +6,8 @@ Vert.x is a quite new, exciting project. It is a universal tool designed to make
 
 Even better: You don't have to mess around with communication between separate modules of an application. The vert eventBus provides a fantastic easy way to send messages and data around, even between clients and servers running on different machines somewhere on the internet.
 
+And, last but not least, Vert.x is multilingual. You can easily write Verticles in Java, Scala, Ruby, Groovy, or Javascript and all work neatly and friendly together.
+
 ### Data store: [MongoDB](http://www.mongodb.org) and [Mysql](http://www.mysql.com)/[PostgreSQL](http://www.postgresql.org)
 
 We have to use mysql/postgreSQL, because legacy elexis is built on it. But since sql databases are not well suited for the task of a distributed data store, the final goal ist, to migrate to NoSQL. After some evaluating, MongoDB proves best suited for our needs (with [CouchDB](http://couchdb.apache.org) running up).
