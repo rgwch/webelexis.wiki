@@ -31,7 +31,13 @@ In this automation is the drawback, though. At least in my opinion. Everything i
 So I decided to learn JavaScript. And making this step, I learned, that it is much more tedious to program in Javascript than in Java. Debugging becomes an adventure as it was in times of C/C++.
 Fortunately there is help. You don't have to code everything by yourself. There are great JavaScript Libraries around.
 
-#### General help: jQuery
+#### General toolbox: [jQuery](http://jquery.com)
 
+Most of programs written in JavaScript, make use of jQuery. It ist difficult to program something like 
+
+     $("#myhtmlsomething').getVal()
+     $(".somecssclass").putVal("anything")
+
+without jQuery. Of course, it must be possible. But, since jQuery exists, why should I try to find out?
 
 
