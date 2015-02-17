@@ -56,3 +56,6 @@ This is a collection of different tasks:
 * we need a safe and reliable way to transfer objects from the client back to the server.
 
 There are a number of libraries to achieve these tasks. After some looking around, I ended up with either [AngularJS](https://angularjs.org) or [KnockoutJS](http://knockoutjs.com). Both seemed to provide the things I needed, so the decision was not easy, and somewhat arbitrary. Finally I chose KnockoutJS.
+
+----
+If you read until here, you are ready to [[setup your developing environment|Setup]] for Webelexis.
