@@ -51,9 +51,9 @@ Having said, that we want to support as many platforms as possible, we have to c
 This is a collection of different tasks:
 
 * We don't want to reload the whole page, when the user clicks something. Instead, we want a single window. The key for this task is [Ajax](http://web.archive.org/web/20080702075113/http://www.adaptivepath.com/ideas/essays/archives/000385.php). 
-* We want an easy transfer of server based objects into the client view. The key concept here is Databinding.
-* we want to separate design from application logic. 
-* we need a safe and reliable way to transfer objects from the client back to the server.
+* We want an easy transfer of server based objects into the client view and vice versa. The key concept here is Databinding.
+* we want to separate design from application logic.
+* we want to move load from the server to the client. Most clients today are powerful enough to do some data processing, while servers tend to be overloaded.
 
 There are a number of libraries to achieve these tasks. After some looking around, I ended up with either [AngularJS](https://angularjs.org) or [KnockoutJS](http://knockoutjs.com). Both seemed to provide the things I needed, so the decision was not easy, and somewhat arbitrary. Finally I chose KnockoutJS.
 
