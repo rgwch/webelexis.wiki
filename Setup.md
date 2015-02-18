@@ -1,6 +1,6 @@
 ## Development environment
 
-Webelexis can be build and run on Linux, Mac and Windows. 
+Webelexis can be build and run on Linux, [[Mac|Mac environment]] and Windows. 
 
 ### what you'll need
 
@@ -17,7 +17,7 @@ Webelexis can be build and run on Linux, Mac and Windows.
 
 ### how to begin
 
-find the langs.properties file in your vert.x cont-directory and change the line starting with "scala" to:
+find the langs.properties file in your vert.x configuration directory (usually $VERTX_HOME/conf) and change the line starting with "scala" to:
 
     scala=io.vertx~lang-scala_2.10~1.1.0-M1:org.vertx.scala.platform.impl.ScalaVerticleFactory
 
