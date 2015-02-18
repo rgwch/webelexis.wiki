@@ -28,14 +28,14 @@ Since we want to support as many devices as possible, there is only one choice, 
 The language of choice for browser based software is JavaScript. There are many options to reduce the amount of work to create such an application.
 
 Two obvious solutions are [Google's GWT](http://www.gwtproject.org) and [Eclipse's RAP](http://eclipse.org/rap/). Both let you write your code in Java, using your favorite IDE and Debugging tools, and convert it automagically into a browser-app.
-In this automation is the drawback, though. At least in my opinion. Everything is hidden. You can't easily understand what happens, and you can't easily modify the output, and it's difficult to leave the predefined path of the toolkit. I gave both a try, but didn't really succeed. This ist definitely my own fault, since other people created great software with either GWT or RAP. But it's not working for me.
+In this automation lies the drawback, though. At least in my opinion. Everything is hidden. You can't easily understand what happens, and you can't easily modify the output, and it's difficult to leave the predefined path of the toolkit. I gave both a try, but didn't really succeed. This ist definitely my own fault, since other people created great software with either GWT or RAP. But it's not working for me.
 
 So I decided to learn JavaScript. And making this step, I learned, that it is much more tedious to program in Javascript than in Java. Debugging becomes an adventure as it was in times of C/C++.
 Fortunately there is help. You don't have to code everything by yourself. There are great JavaScript Libraries around.
 
 #### General toolbox: [jQuery](http://jquery.com)
 
-Most programs written in JavaScript, make use of jQuery. It ist cumbersome to program something like 
+Many programs written in JavaScript, make use of jQuery. It ist cumbersome to program something like 
 
      $("#myhtmlsomething').getVal()
      $(".somecssclass").putVal("anything")
