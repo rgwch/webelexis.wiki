@@ -44,13 +44,13 @@ If you want authenticate users, you'll need your mongodb server running. If it i
 
      mongod --dbpath <your favorite database directory>
 
-Then launch the mongo db console.  and insert your first user:
+Then launch the mongo db console,  and insert your first user:
 
     mongo
     use webelexis
-    db.users.insert({username: "someName", passwort: "yourSecretPassword"})
+    db.users.insert({username: "someName", password: "yourSecretPassword"})
 
-that's all. Notice that, other than with traditional databases, you had not to setup any tables, schemas etc. If you want to check what you've just inserted, try, still from the mongo console:
+That's all. Notice that, other than with traditional databases, you had not to setup any tables, schemas etc. If you want to check what you've just inserted, try, still from the mongo console:
 
    db.users.find()
 
