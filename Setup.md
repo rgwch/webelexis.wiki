@@ -29,9 +29,10 @@ Then, try an an initial download and launch:
 
 On first launch, this will take some time do download dependencies.
 
-Then, launch your favorite browser and point to localhost:8080. You should see an empty webelexis Agenda.
+After compiling, grade will complain that there is no conf.json. copy config_sample.json to conf.json and edit the entries. Make sure to produce a valid JSON file. You can paste it into [jsonlint](http://jsonlint.com) to check.
 
-copy config_sample.json to conf.json and edit the entries. Be careful to have a valid json file. You can paste it into www.jsonlint.com to check.
+Run again 'gradle runMod' and now it should launch the Server modules. Start your favorite browser and point it to localhost:8080. You should see an empty webelexis Agenda.
+
  
-troubleshooting
+#### troubleshooting
 "ch.webelexis.agenda.Server not found" - you have probably not the correct java version. Check java -version.
