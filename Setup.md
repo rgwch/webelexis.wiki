@@ -1,6 +1,6 @@
 ## Development environment
 
-Webelexis can be build and run on Linux, [[Mac|Mac environment]] and Windows. 
+Webelexis can be build and run on Linux, [[Mac|Mac environment]] and Windows. 64 Bit variants are recommended.
 
 ### what you'll need
 
@@ -13,6 +13,7 @@ Webelexis can be build and run on Linux, [[Mac|Mac environment]] and Windows.
 * A working and Running Elexis Server, either Mysql or PostgreSQL based.
 * [gradle](https://gradle.org).
 * [Vert.x](http://vertx.io) 
+* [MongoDB](http://www.mongodb.org)
 
 
 ### how to begin
@@ -29,10 +30,11 @@ Then, try an an initial download and launch:
 
 On first launch, this will take some time do download dependencies.
 
-After compiling, grade will complain that there is no conf.json. copy config_sample.json to conf.json and edit the entries. Make sure to produce a valid JSON file. You can paste it into [jsonlint](http://jsonlint.com) to check.
+After compiling, grade will complain that there is no conf.json. Copy config_sample.json to conf.json and edit the entries. Make sure to produce a valid JSON file. You can paste it into [jsonlint](http://jsonlint.com) to check.
 
 Run again 'gradle runMod' and now it should launch the Server modules. Start your favorite browser and point it to localhost:8080. You should see an empty webelexis Agenda.
 
  
 #### troubleshooting
 "ch.webelexis.agenda.Server not found" - you have probably not the correct java version. Check java -version.
+If you still have trouble, try 'gradle clean', 'gradle compile' and 'gradle runMod'
