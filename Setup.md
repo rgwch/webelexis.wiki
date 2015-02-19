@@ -33,3 +33,5 @@ Then, launch your favorite browser and point to localhost:8080. You should see a
 
 copy config_sample.json to conf.json and edit the entries. Be careful to have a valid json file. You can paste it into www.jsonlint.com to check.
  
+troubleshooting
+"ch.webelexis.agenda.Server not found" - you have probably not the correct java version. Check java -version.
