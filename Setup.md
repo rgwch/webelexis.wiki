@@ -30,3 +30,6 @@ Then, try an an initial download and launch:
 On first launch, this will take some time do download dependencies.
 
 Then, launch your favorite browser and point to localhost:8080. You should see an empty webelexis Agenda.
+
+copy config_sample.json to conf.json and edit the entries. Be careful to have a valid json file. You can paste it into www.jsonlint.com to check.
+ 
