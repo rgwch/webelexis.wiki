@@ -38,3 +38,20 @@ Run again 'gradle runMod' and now it should launch the Server modules. Start you
 #### troubleshooting
 "ch.webelexis.agenda.Server not found" - you have probably not the correct java version. Check java -version.
 If you still have trouble, try 'gradle clean', 'gradle compile' and 'gradle runMod'
+
+### Authorization
+If you want authenticate users, you'll need your mongodb server running. If it is not already launched, try
+
+     mongod --dbpath <your favorite database directory>
+
+Then launch the mongo db console.  and insert your first user:
+
+    mongo
+    use webelexis
+    db.users.insert({username: "someName", passwort: "yourSecretPassword"})
+
+that's all. Notice that, other than with traditional databases, you had not to setup any tables, schemas etc. If you want to check what you've just inserted, try, still from the mongo console:
+
+   db.users.find()
+
+The username and the password you provided will now be an authorized user of the webelexis agenda.
