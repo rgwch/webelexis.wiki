@@ -5,14 +5,14 @@ The physician's practice software Elexis(tm) has become one of the major players
 
 Webelexis, being primarily a hobby project and a playground for me, tries to develop a new approach to some of the features of Elexis, mainly a web based surface (hence the name 'Webelexis'). At this time, I don't know wether this will lead somewhere, but, well, here are the tasks:
 
- * create a user interface based on modern techniques, which should be usable with PC's as well as with mobile devices.
+ * create a user interface based on modern techniques, which should be usable with PC's as well as with mobile devices. ([[Why?|Why a web based UI]])
 
-* create a user concept that allows sharing of well defined extracts of the contained sensitive data in a secure manner.
+* create a user concept that allows sharing of well defined extracts of the contained sensitive data in a secure manner. ([[Why?|Why sharing data]])
 
-* migrate to a modern distributed noSQL-Database.
+* migrate to a modern distributed NoSQL-Database. ([[Why?|Why NoSQL]]
 
-* Allow a soft migration. The user should be able to use the legacy system in parallel.
+* Allow a soft migration. The user should be able to use the legacy system in parallel. [[Why?|Why soft migration]]
 
 Well, of course nothing of these ideas exists now and probably not all of these will survive until the final product. Until now, I've made some preliminary [[design-decisions|Decisions]], and the only existing part is a public Calendar View (subproject webelexis-agenda).
 
-If you want to be part of this, you're welcome.
+If you'd like to be part of this, you're welcome.
