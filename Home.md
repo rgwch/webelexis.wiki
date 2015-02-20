@@ -5,7 +5,7 @@ The physician's practice software Elexis(tm) has become one of the major players
 
 Webelexis, being primarily a hobby project and a playground for me, tries to develop a new approach to some of the features of Elexis, mainly a web based surface (hence the name 'Webelexis'). At this time, I don't know wether this will lead somewhere, but, well, here are the tasks:
 
- * create a [[user interface|Web UI]] based on modern techniques, which should be usable with PC's as well as with mobile devices.
+ * create a user interface based on modern techniques, which should be usable with PC's as well as with mobile devices.
 
 * create a user concept that allows sharing of well defined extracts of the contained sensitive data in a secure manner.
 
