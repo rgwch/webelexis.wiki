@@ -1,0 +1,3 @@
+* Many users would like to have their patient records handy while they are on a visit or at home. And these people use many different devices to access the internet. The best way to ensure compatibility with many devices ist, to run the software in a web browser.
+
+* There is a growing need to give patients access to parts of their data. This should be as easy as possible. Since most people are used to their browsers, a browser based system is preferred over a program, they have to install.
