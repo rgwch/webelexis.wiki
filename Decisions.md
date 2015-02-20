@@ -2,7 +2,7 @@
 
 #### Back End: [Vert.x](http://vertx.io)
 
-Vert.x is a quite new, exciting project. It is a universal tool designed to make the best use of today's hardware. It uses not only the multicore/multithread capabilities of modern servers, but also the power of servers distributed over a network or even the internet. And, most important, there is no multithreading, no deadlocks. You create just a simple bare bone single threaded verticle and vertx does the rest to scale it to a multiprocessor- or even multiserver- environment.
+Vert.x is a quite new, exciting project. It is an application platform, designed to make the best use of today's hardware. It uses not only the multicore/multithread capabilities of modern servers, but also the power of servers distributed over a network or even the internet. And, most important, there is no multithreading, no deadlocks. You create just a simple bare bone single threaded verticle and vertx does the rest to scale it to a multiprocessor- or even multiserver- environment.
 
 Even better: You don't have to mess around with communication between separate modules of an application. The Vert.x EventBus provides a fantastic easy way to send messages and data around, even between clients and servers running on different machines somewhere on the internet.
 
