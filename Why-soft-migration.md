@@ -1,0 +1,1 @@
+Webelexis is not meant to replace Elexis. Instead, it should become an addition, to help with some tasks. Most of the hard work will be done by the original system. Therefore, Webelexis must use the same general database structure.
