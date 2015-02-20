@@ -1,5 +1,5 @@
 ## Webelexis
-### taking [Elexis](http://www.elexis.ch) to the web
+### Taking [Elexis&tm;](http://www.elexis.ch) to the web
 
 The physician's practice software Elexis has become one of the major players in the swiss medical software market. Since its launch in 2005 it grew from a one-man-show to a project, powered by an OpenSoure Community led bei [Niklaus Giger](http://www.github.com/ngiger), and a commercial Company, [Medelexis AG](http://www.medelexis.ch).
 
