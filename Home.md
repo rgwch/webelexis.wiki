@@ -1,9 +1,9 @@
 ## Webelexis
 ### Taking [Elexis](http://www.elexis.ch) to the web
 
-The physician's practice software Elexis(tm) has become one of the major players in the swiss medical software market. Since its launch in 2005 it grew from a one-man-show to a project, powered by an OpenSoure Community led bei [Niklaus Giger](http://www.github.com/ngiger), and a commercial Company, [Medelexis AG](http://www.medelexis.ch).
+The OpenSource physician's practice software 'Elexis' has become one of the major players in the swiss medical software market. Since its launch in 2005 it grew from a one-man-show to a project, powered by an OpenSoure Community led bei [Niklaus Giger](http://www.github.com/ngiger), and a commercial Company, [Medelexis AG](http://www.medelexis.ch).
 
-Webelexis, being primarily a hobby project and a playground for me, tries to develop a new approach to some of the features of Elexis, mainly a web based surface (hence the name 'Webelexis'). At this time, I don't know wether this will lead somewhere, but, well, here are the tasks:
+Webelexis, being primarily a hobby project and a playground for me, tries to develop a new approach to some of the features of Elexis, mainly a web based surface (hence the name 'Webelexis'). At this time, I don't know wether this will go somewhere, but, well, here are the tasks:
 
  * create a user interface based on modern techniques, which should be usable with PC's as well as with mobile devices. ([[Why?|Why a web based UI]])
 
