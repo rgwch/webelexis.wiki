@@ -45,7 +45,7 @@ without jQuery. Of course, it must be possible. But, since jQuery exists, why sh
 
 #### UI design: [Twitter Bootstrap](http://getbootstrap.com)
 
-Having said, that we want to support as many platforms as possible, we have to consider everything from phone to big screen. Well, it's quite tedious to create user interfaces for all possible sizes. Except if you use Twitter bootstrap for this task.
+Having said, that we want to support as many platforms as possible, we have to consider everything from phone to big screen. Well, it's quite tedious to create user interfaces for all possible sizes. Unless you use Twitter bootstrap for this task. 
 
 #### Single Page Application support
 
