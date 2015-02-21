@@ -1,4 +1,4 @@
-Thera er to operation modes for the webelexis agenda. First, without log-in, patients can enter appointments directly via the internet:
+There are to operation modes for the webelexis agenda. First, without log-in, patients can enter appointments directly via the internet:
 ![Browser-View](http://www.elexis.ch/webelexis/images/browser-view.png)
 
 The Web Ui adapts to different screen sizes. This one might be ob a tablet.
