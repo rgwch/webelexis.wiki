@@ -32,7 +32,7 @@ On first launch, this will take some time do download dependencies.
 
 After compiling, grade will complain that there is no conf.json. Copy config_sample.json to conf.json and edit the entries. Make sure to produce a valid JSON file. You can paste it into [jsonlint](http://jsonlint.com) to check.
 
-Run again 'gradle runMod' and now it should launch the Server modules. Start your favorite browser and point it to localhost:8080. You should see an empty webelexis Agenda.
+Run again 'gradle runMod' and now it should launch the Server modules. Start your favorite browser and point it to localhost:2015. You should see an empty webelexis Agenda. (2015 ist the default port for Webelexis, which happens to be also the year, when Webelexis was launched. Of course you can always define a different port.)
 
  
 #### troubleshooting
