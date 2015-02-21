@@ -32,7 +32,7 @@ In this automation lies the drawback, though. At least in my opinion. Everything
 
 So I decided to learn JavaScript. And making this step, I learned, that it is much more tedious to program in Javascript than it is in Java. The coding-debugging-coding cycle becomes an adventure as it was in times of C/C++ (or I probably just didn't find the right tools for the job yet).
 
-Fortunately there is help. You have to code everything by yourself. There are great JavaScript Libraries around.
+Fortunately there is help. You don't have to code everything by yourself. There are great JavaScript Libraries around.
 
 #### General toolbox: [jQuery](http://jquery.com)
 
@@ -56,7 +56,8 @@ This is a collection of different tasks:
 * we want to separate design from application logic.
 * we want to move load from the server to the client. Most clients today are powerful enough to do some data processing, while servers tend to be overloaded.
 
-There are a number of libraries to achieve these tasks. After some looking around, I ended up with either [AngularJS](https://angularjs.org) or [KnockoutJS](http://knockoutjs.com). Both seemed to provide the things I needed, so the decision was not easy, and somewhat arbitrary. Finally I chose KnockoutJS.
+There are a number of libraries to achieve these tasks. After some looking around, I ended up with either [AngularJS](https://angularjs.org) or [KnockoutJS](http://knockoutjs.com). While they work quite differently, they both seemed to provide the things I needed, so the decision was not easy, and somewhat arbitrary. Finally I chose KnockoutJS. Mainly because I understood better, how it works.
 
 ----
 If you read until here, you are ready to [[setup your developing environment|Setup]] for Webelexis.
+Or, maybe you'd like to look, what are the [[tasks|Tasks]]?
