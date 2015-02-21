@@ -57,6 +57,3 @@ That's all. Notice that, other than with traditional databases, you had not to s
 
 The username and the password you provided will now be an authorized user of the webelexis agenda.
 
-### Still not working?
-
-Chances are, that I'll be happy to assist you, since I'd like you to contribute :)
