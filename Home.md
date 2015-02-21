@@ -15,4 +15,4 @@ Webelexis, being primarily a hobby project and a playground for me, tries to dev
 
 Well, of course nothing of these ideas exists now and probably not all of these will survive until the final product. Until now, I've made some preliminary [[design-decisions|Decisions]], and the only existing part is a public Calendar View (subproject [[webelexis-agenda|Webelexis-Agenda]]).
 
-If you'd like to be part of this, you're welcome.
+If you'd like to be part of this, you're welcome. Probably you would like to check the most important [[tasks|Tasks]] first?
