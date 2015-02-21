@@ -32,11 +32,11 @@ In this automation lies the drawback, though. At least in my opinion. Everything
 
 So I decided to learn JavaScript. And making this step, I learned, that it is much more tedious to program in Javascript than it is in Java. The coding-debugging-coding cycle becomes an adventure as it was in times of C/C++ (or I probably just didn't find the right tools for the job yet).
 
-Fortunately there is help. I didn't have to code everything by myself. There are great JavaScript Libraries around.
+Fortunately there is help. You have to code everything by yourself. There are great JavaScript Libraries around.
 
 #### General toolbox: [jQuery](http://jquery.com)
 
-Many programs written in JavaScript, make use of jQuery. It ist cumbersome to program something like 
+Many programs written in JavaScript make use of jQuery. It ist cumbersome to program something like 
 
      $("#myhtmlsomething').getVal()
      $(".somecssclass").putVal("anything")
