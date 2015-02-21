@@ -1,0 +1,1 @@
+![Browser-View](http://www.elexis.ch/webelexis/images/browser-view.png)
