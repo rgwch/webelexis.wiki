@@ -6,7 +6,7 @@ Webelexis can be build and run on Linux, [[Mac|Mac environment]] and Windows. 64
 
 * [git](http://git-scm.com)
 * A [Java 8 SDK](http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html)
-* A Java IDE for the server side parts. I recommend [Eclipse](http://www.eclipse.org).
+* A Java IDE for the server side parts. I recommend [Eclipse](http://www.eclipse.org). Actually: Using Java is optional. All Server side parts are Vert.X Verticles or Modules, thus using Scala, Ruby or Groovy would be perfectly ok.
 * An Editor for the Client side stuff. This can be the IDE or a separate program. I recommend [Adobe Brackets](http://brackets.io).
 * A Browser to run and debug the client side code. I recommend [Google Chrome]
 (https://www.google.com/chrome/browser/desktop/index.html)
