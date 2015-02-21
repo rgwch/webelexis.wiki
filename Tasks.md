@@ -3,4 +3,6 @@ I understand that some work towards elexis headless has already been done, but I
 
 + The next task is a browser view on the consultation list and patient details. 
 
-+ And we need a browser based consultation view, probably wit [CKEditor](http://ckeditor.com) to write entries.
++ And we need a browser based consultation view, probably with [CKEditor](http://ckeditor.com) to write entries.
+
+If you want to contribute, you'd probably like to setup a [[development environment|setup]| for Webelexis
