@@ -13,6 +13,6 @@ Webelexis, being primarily a hobby project and a playground for me, tries to dev
 
 * Allow a soft migration. The user should be able to use the legacy system in parallel. [[Why?|Why soft migration]]
 
-Well, of course nothing of these ideas exists now and probably not all of these will survive until the final product. Until now, I've made some preliminary [[design-decisions|Decisions]], and the only existing part is a public Calendar View (subproject webelexis-agenda).
+Well, of course nothing of these ideas exists now and probably not all of these will survive until the final product. Until now, I've made some preliminary [[design-decisions|Decisions]], and the only existing part is a public Calendar View (subproject [[webelexis-agenda|Webelexis-Agenda]]).
 
 If you'd like to be part of this, you're welcome.
