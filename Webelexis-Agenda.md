@@ -1,4 +1,4 @@
-There are to operation modes for the webelexis agenda. First, without log-in, patients can check for free time slots and enter appointments directly via the internet. This is, what they might see on a desktop browser:
+There are two operation modes for the webelexis agenda. First, without log-in, patients can check for free time slots and enter appointments directly via the internet. This is, what they might see on a desktop browser:
 ![Browser-View](http://www.elexis.ch/webelexis/images/browser-view.png)
 
 The Web Ui adapts to different screen sizes. This one might be on a tablet.
