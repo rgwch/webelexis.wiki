@@ -24,4 +24,4 @@ Then follow the instructions [here](http://vertx.io/install.html) to install Ver
 
 (if you don't have yaourt installed, you can install it via 'pacman -S yaourt')
 
-this installs vertx at '/opt'. You'd probably like to add 'export VERTX_HOME=/opt' to your .profile and add '$VERTX_HOME/bin' to your path.
+this installs vertx at '/opt'. You'd probably like to add 'export VERTX_HOME=/opt/vertx' to your .profile and add '$VERTX_HOME/bin' to your path.
