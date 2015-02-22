@@ -18,8 +18,8 @@ Then follow the instructions [here](http://vertx.io/install.html) to install Ver
     sudo pacman -Syu
     sudo pacman -S jdk8-openjdk
     sudo pacman -S git
-    sudo pacman -S gradle
+    yaourt -S gradle
     sudo pacman -S mongodb
     yaourt -S vertx
 
-(if you don't have yaourt installed, either install it (pacman -S yaourt), or follow the instructions on the [vertx.io](http://vertx.io/install.html) site to install Vert.x manually
+(if you don't have yaourt installed, you can install it via 'pacman -S yaourt')
