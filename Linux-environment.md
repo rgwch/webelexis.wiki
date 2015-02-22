@@ -15,7 +15,11 @@ Then follow the instructions [here](http://vertx.io/install.html) to install Ver
 
 ## Arch Linux/Manjaro variants
 
-sudo pacman -Syu
-sudo pacman -S git
-sudo pacman -S gradle
-sudo pacman -S mongodb
+    sudo pacman -Syu
+    sudo pacman -S jdk8-openjdk
+    sudo pacman -S git
+    sudo pacman -S gradle
+    sudo pacman -S mongodb
+    yaourt -S vertx
+
+(if you don't have yaourt installed, either install it (pacman -S yaourt), or follow the instractions on the [vertx.io](http://vertx.io/install.html) site to install Vert.x manually
