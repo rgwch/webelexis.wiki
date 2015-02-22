@@ -1,0 +1,19 @@
+Since there are many Linux distros around, I can't describe the setup for all of them. here are two of the widest used systems:
+
+## Debian/Ubuntu variants
+
+sudo apt-get update
+sudo apt-get upgrade
+sudo add-apt-repository ppa:webupd8team/java
+sudo apt-get update
+sudo apt-get install oracle-java8-installer
+sudo apt-get install git
+sudo apt-get install gradle
+sudo apt-get install mongodb
+
+## Arch Linux/Manjaro variants
+
+sudo pacman -Syu
+sudo pacman -S git
+sudo pacman -S gradle
+sudo pacman -S mongodb
