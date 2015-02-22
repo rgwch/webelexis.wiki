@@ -36,7 +36,7 @@ Fortunately there is help. You don't have to code everything by yourself. There 
 
 #### General toolbox: [jQuery](http://jquery.com)
 
-Many programs written in JavaScript make use of jQuery. So many things get easier with this lib. Of course, you can di the same things somehow without jQuery. But, since jQuery exists, why should I try to find out?
+Many programs written in JavaScript make use of jQuery. So many things get easier with this lib. Of course, you can do the same things somehow without jQuery. But, since jQuery exists, why should I try to find out how?
 
 #### UI design: [Twitter Bootstrap](http://getbootstrap.com)
 
