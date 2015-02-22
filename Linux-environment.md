@@ -1,4 +1,4 @@
-Since there are many Linux distros around, I can't describe the setup for all of them. here are two of the widest used systems:
+Since there are many Linux distros around, I can't describe the setup for all of them. Here are two of the widest used systems:
 
 ## Debian/Ubuntu variants
 
