@@ -1,6 +1,6 @@
 ## Development environment
 
-Webelexis can be build and run on Linux, [[Mac|Mac environment]] and Windows. 64 Bit variants are recommended.
+Webelexis can be build and run on [[Linux|Linux environment]], [[Mac|Mac environment]] and Windows. 64 Bit variants are recommended.
 
 ### what you'll need
 
