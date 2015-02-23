@@ -9,7 +9,7 @@ Webelexis, being primarily a hobby project and a playground for me, tries to dev
 
 * create a user concept that allows sharing of well defined extracts of the contained sensitive data in a secure manner. ([[Why?|Why sharing data]])
 
-* migrate to a modern distributed NoSQL-Database. ([[Why?|Why NoSQL]]
+* migrate to a modern distributed NoSQL-Database. ([[Why?|Why NoSQL]])
 
 * Allow a soft migration. The user should be able to use the legacy system in parallel. [[Why?|Why soft migration]]
 
