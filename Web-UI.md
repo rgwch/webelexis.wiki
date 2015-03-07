@@ -7,4 +7,5 @@ You can write JavaScript code in a simple editor, and you can try it in almost a
 
 Unfortunately, there are some drawbacks with this approach. The biggest one is: You will end up with a single file of several thousand lines of code for a nontrivial program, and after a while, you won't understand your own code anymore.
 
-Obviously, there's a need to modularize and structurize code. And there is even a standard for this: *AMD* (No, not the Company, but the "Asynchronous Module Definition".
+Obviously, there's a need to modularize and structurize code. And there is even a standard for this: *AMD* (No, not the Company, but the "Asynchronous Module Definition"). There are several tools to handle AMD compliant JavaScript Modules. I chose [requirejs](http://requirejs.org/). This information should give you a starting point to understand some "strange" lines in the webelexis client-side code.
+
