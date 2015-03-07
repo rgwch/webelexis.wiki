@@ -13,5 +13,13 @@ Obviously, there's a need to modularize and structurize code. And there is even 
 
 Another need is a fast, responsive UI. The user doesn't want to wait for page reloads as in the good old Web 1.0 times. Therefore we can not ask the server, to send a whole new neatly prepared HTML-Document for every user action. Instead, we only ask the server to send the data, we are actually interested in, and let the client do the work to present them nicely. This technique is frequently referred to as "AJAX".
 
-But how display new data in an existing HTML document in the user's browser? The way to go is direct manipulation of the browser's internal representation of the HTML. The so called DOM (Document Object Model). Doing this is not very fun. There are so many elements and markups in a single HTML page and its resulting DOM. You don't really want to manipulate this manually.
+But how display new data in an existing HTML document in the user's browser without reloading? The way to go is direct manipulation of the browser's internal representation of the HTML. The so called DOM (Document Object Model). Doing this is not very fun. There are so many elements and markups in a single HTML page and its resulting DOM. You don't really want to manipulate this manually.
 
+## Data Binding
+The trick is, to identify in the HTML source the places, where interesting data should show up and let a framework do the boring job to change contents according to user actions. Such a framework is [KnockoutJS](http://knockoutjs.com/) It is not the only one. But it's the one I chose. 
+With KnockoutJS you produce your data in JavaScript (the "Model"), including server calls to get them, and bind them to previously declared HTML elements (the "View"). KnockoutJS listens for changes of the model and mirrors them to the view, and vice versa, if the user changes something on the view, it reflects this back into the model.
+
+## Routing
+If the user clicks on the "back" button of the browser, they expect to return to a previous state. And if the user bookmarks a page, they expect to get exactly to this place, when calling the bookmark at a later time,
+Achieving this behaviour programmatically, is a bit tricky, since the browser's back button simply goes back to the previous stored URL. Therefore, a first step is, to connect URLs to program states. A commonly used technique is 'hashtag routing': The Meaning of http://www.website.com#someState is not to go to a subdirectory of the site, but to launch the application on that site in a defined state.
+There are some libraries to help with such routing (e.g. [Sammy.js](http://sammyjs.org/) or [CrossroadsJS](http://millermedeiros.github.io/crossroads.js/). But after some loking around, I decided to hand-wire routing, similar to the concept described by [lshift](https://github.com/lshift/knockout-routing).
