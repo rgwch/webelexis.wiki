@@ -1,4 +1,4 @@
-The user interface of Webelexis. At this time it is merely experimental. Unfortunately, set up od the build environment is a bit tricky, but I'm working on a simpler procedure. First a short introduction.
+The user interface of Webelexis. At this time it is merely experimental. Unfortunately, set up of the build environment is a bit tricky, but I'm working on a simpler procedure. First a short introduction.
 
 ## Plain JavaScript
 Browser based software is normally written in JavaScript. People who don't like the somewhat easygoing style of this script language, tend to use some form of preprocessor, like CoffeeScript or TypeScript. Or even huge frameworks like Google's GWT. But in the end, it's always JavaScript going to the browser.
