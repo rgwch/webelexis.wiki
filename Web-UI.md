@@ -5,4 +5,6 @@ So, in my opinion, you better learn JavaScript to understand, what's going on.
 
 You can write JavaScript code in a simple editor, and you can try it in almost any browser. Even more: Most browsers offer a debugger for your JavaScript code right at your fingertips: Just hit F12 in Firefox or Chrome. (well, this won't work on Mac. There you go to the Menu and select: Developer Tools).
 
-Unfortunately, there are some drawbacks with this approach. The biggest one is: You will end up with a single file of several thousand lines of code for a nontrivial program, and after a while, you won't understand your own code.
+Unfortunately, there are some drawbacks with this approach. The biggest one is: You will end up with a single file of several thousand lines of code for a nontrivial program, and after a while, you won't understand your own code anymore.
+
+Obviously, there's a need to modularize and structurize code. And there is even a standard for this: *AMD* (No, not the Company, but the "Asynchronous Module Definition".
