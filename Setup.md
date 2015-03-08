@@ -30,7 +30,7 @@ Next step: find the langs.properties file in your vert.x configuration directory
 Then, try an an initial download and launch:
 
      git clone https://github.com/rgwch/webelexis.git webelexis
-     cd webelexis
+     cd webelexis/webelexis-agenda
      gradle runMod
 
 On first launch, this will take some time do download dependencies.
