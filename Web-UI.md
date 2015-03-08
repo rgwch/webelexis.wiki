@@ -11,7 +11,7 @@ Unfortunately, there are some drawbacks with this approach. The biggest one is: 
 ## Modules
 Obviously, there's a need to modularize and structurize code. And there is even a standard for this: *AMD* (No, not the Company, but the "Asynchronous Module Definition"). There are several tools to handle AMD compliant JavaScript Modules. I chose [RequireJS](http://requirejs.org/). This information should give you a starting point to understand some "strange" lines in the webelexis client-side code.
 
-Another need is a fast, responsive UI. The user doesn't want to wait for page reloads as in the good old Web 1.0 times. Therefore we can not ask the server, to send a whole new neatly prepared HTML-Document for every user action. Instead, we only ask the server to send the data, we are actually interested in, and let the client do the work to present them nicely. This technique is frequently referred to as "AJAX".
+Another need is a fast, responsive UI. The user doesn't want to wait for page reloads as in the good old Web 1.0 times. Therefore we can not ask the server to send a whole new neatly prepared HTML-Document for every user action. Instead, we only ask the server to send the data we are actually interested in, and let the client do the work to present them nicely. This technique is frequently referred to as "AJAX".
 
 But how display new data in an existing HTML document in the user's browser without reloading? The way to go is direct manipulation of the browser's internal representation of the HTML. The so called DOM (Document Object Model). Doing this is not very fun. There are so many elements and markups in a single HTML page and its resulting DOM. You don't really want to manipulate this manually.
 
