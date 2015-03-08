@@ -46,3 +46,4 @@ Okay, you don't need to do this now, you can just
     git clone http://github.com/rgwch/webelexis, there's all included.
 
 ## Building a website
+It is possible to assemble all the sources manually into a working website. But with some tools, things get easier. I don't like the large build tools, and so I chose [npm](https://www.npmjs.com) and [codekit](https://incident57.com/codekit/).
