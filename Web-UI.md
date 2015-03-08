@@ -28,8 +28,21 @@ There are some libraries to help with such routing (e.g. [Sammy.js](http://sammy
 It is difficult to create a layout which is equally useful for small and big screen sizes. In fact, it is quite impossible. Some designers create several layouts for several devices. Others use toolkits that provide some help with this task. Both approaches have their advantages and disadvantages. The latter needs less manpower but never matches completely to every screen. I decided to follow this path, because I'm not a talented designer. A great CSS library is [twitter bootstrap](http://getbootstrap.com/). The designer creates 'mobile first', i.e. match smaller screen sizes, and the library helps in making better use of more screen estate. The basic principle is, to place vertical arrangements of functional blocks horizontally on wider devices. With bootstrap, each element uses between 1/12 and 12/12 of the available width, and the designer can distribute these 12/12 differently for different screens (xs, sm, md, and lg).
 Besides this basic layout, bootstrap offers lots of CSS goodies and components.
 
+## HTML
+Some people really like writing HTML. I don't. There are too many < and > and / around to write quickly and it is difficult to see what happens without loading the page into the browser. On the other hand, there are WYSIWYG editors for HTNL where you don't see what happens under the hood and where it is difficult to make predictable layouts. And it is difficult to use a tool like bootstrap with a WYSIWYG editor.
+
+There is a better (in my opinion) solution: [Jade](http://jade-lang.com). Jade is a terse, concise language and a compiler to produce plain HTML from easy readable templates. 
+
 ## Collecting all the stuff
-As you might guess, there are a lot of libraries needed to do all the things I mentioned above. Of course, one can find and install them manually. But again, there's help to do the boring work. I decided to use [bower](http://bower.io). With this tool, all you have to do to find and install, say, requirejs is: 
+As you might guess, there are a lot of libraries needed to do all the things I mentioned above. Of course, one can find and install them manually. But again, there's help to do the boring work. I decided to use [bower](http://bower.io). With this tool, all you have to do to find and install all the things above is: 
 
     bower install requirejs
+    bower install bootstrap
+    bower install knockout
+    bower install vertxbus
 
+Okay, you don't need to do this now, you can just 
+
+    git clone http://github.com/rgwch/webelexis, there's all included.
+
+## Building a website
