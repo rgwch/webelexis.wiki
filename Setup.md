@@ -18,7 +18,12 @@ Webelexis can be build and run on [[Linux|Linux environment]], [[Mac|Mac environ
 
 ### how to begin
 
-find the langs.properties file in your vert.x configuration directory (usually $VERTX_HOME/conf) and change the line starting with "scala" to:
+Make sure you have the following environment variables set, if the install process didn't already:
+* VERTX_HOME: To the base directory of Vert.x
+* VERTX_MODS: A directory for Vert.x to store generated and downloaded modules.
+If you don't set VERTX_MODS, vert will create a 'mods' directory in the current directory, when you start it.
+
+Next step: find the langs.properties file in your vert.x configuration directory (usually $VERTX_HOME/conf) and change the line starting with "scala" to:
 
     scala=io.vertx~lang-scala_2.10~1.1.0-M1:org.vertx.scala.platform.impl.ScalaVerticleFactory
 
@@ -56,4 +61,3 @@ That's all. Notice that, other than with traditional databases, you had not to s
    db.users.find()
 
 The username and the password you provided will now be an authorized user of the webelexis agenda.
-
