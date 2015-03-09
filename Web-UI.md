@@ -48,4 +48,4 @@ Okay, you don't need to do this now, you can just
 ## Building a website
 It is possible to assemble all the sources manually into a working website. But with some tools, things get easier. I don't like the large build tools, and so I chose [npm](https://www.npmjs.com) and [codekit](https://incident57.com/codekit/). I use npm to compile the whole app, while codekit is used during development. Codekit watches the source directory and recompiles each changed file immediately. It's a Mac program, but I'm sure there exist similar tools for other systems. It is not mandatory, though. Npm would do the job (and npm exists for all major operating systems). It only needs more time to recompile the whole app instead of only changed files.
 
-Look [here](https://github.com/rgwch/webelexis/tree/master/webelexis-base) for notes on installing the client-side build tools.
+Look [here](https://github.com/rgwch/webelexis/blob/master/webelexis-base/readme.md) for notes on installing the client-side build tools.
