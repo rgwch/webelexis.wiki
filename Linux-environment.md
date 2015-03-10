@@ -25,6 +25,7 @@ Then follow the instructions [here](http://vertx.io/install.html) to install Ver
 Notes: 
 * if you don't have yaourt installed, you can install it via 'pacman -S yaourt'
 * if yaourt complains about a missing "strip" program: install 'binutils' first: `sudo pacman -S binutils`
+* on some minimal Arch/Manjaro Linuxes (e.g. Manjaro Netinstall), your will also miss 'fakeroot'. Install it with `sudo pacman -S fakeroot`
 
 this installs vertx at '/opt'. You'd probably like to add 'export VERTX_HOME=/opt/vertx' to your .bashrc and add '$VERTX_HOME/bin' to your path:
 
