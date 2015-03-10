@@ -22,11 +22,12 @@ Then follow the instructions [here](http://vertx.io/install.html) to install Ver
     sudo pacman -S mongodb
     yaourt -S vertx
 
-(if you don't have yaourt installed, you can install it via 'pacman -S yaourt')
+Notes: 
+1 if you don't have yaourt installed, you can install it via 'pacman -S yaourt'
+2 if yaourt complains about a missing "strip" program: install 'binutils' first: `sudo pacman -S binutils`
 
 this installs vertx at '/opt'. You'd probably like to add 'export VERTX_HOME=/opt/vertx' to your .bashrc and add '$VERTX_HOME/bin' to your path:
 
     Add the following lines to .bashrc
     export VERTX_HOME=/opt/vertx
     export PATH=${PATH}:${VERTX_HOME}/bin
-
