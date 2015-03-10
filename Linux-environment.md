@@ -23,6 +23,7 @@ Then follow the instructions [here](http://vertx.io/install.html) to install Ver
     yaourt -S vertx
 
 Notes: 
+
 1 if you don't have yaourt installed, you can install it via 'pacman -S yaourt'
 2 if yaourt complains about a missing "strip" program: install 'binutils' first: `sudo pacman -S binutils`
 
