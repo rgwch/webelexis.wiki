@@ -51,11 +51,11 @@ This is a collection of different tasks:
 * we want to separate design from application logic.
 * we want to move load from the server to the client. Most clients today are powerful enough to do some data processing, while servers tend to be overloaded.
 
-There are a number of libraries to achieve these tasks. After some looking around, I ended up with either [AngularJS](https://angularjs.org) or [KnockoutJS](http://knockoutjs.com). While they work quite differently, they both seemed to provide the things I needed, so the decision was not easy, and somewhat arbitrary. Finally I chose KnockoutJS. Mainly because I understood better, how it works.
+There are a number of libraries to achieve these tasks. After some looking around, I ended up with either [AngularJS](https://angularjs.org) or [KnockoutJS](http://knockoutjs.com). While they work quite differently, they both seemed to provide the things I needed, so the decision was not easy, and somewhat arbitrary. Finally I chose KnockoutJS. Mainly because I understood better, how it works. [Here](http://blog.scottlogic.com/2014/07/30/spa-angular-knockout.html) is a good starting point to compare these two frameworks.
 
 ### Or, something completely different
 
-Webelexis does not enforce this environment. This ist just the starting point I chose for myself. You can build client side code however you like. The only requirement is: It must communicate via the Vert.x EventBus.
+Webelexis does not enforce this environment. This is just the starting point I chose for myself. You can build client side code however you like. The only requirement is: It must communicate via the Vert.x EventBus. (which means not more, than you have to include vertxbus.js and sockjs.js and require the vert.eventbus. That's all) 
 
 ----
 If you read until here, you are ready to [[setup your developing environment|Setup]] for Webelexis.
