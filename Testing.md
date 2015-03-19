@@ -1,0 +1,22 @@
+As a project grows, testing becomes more and more important. In Webelexis, we use the following tools:
+
+* [karma](http://karma-runner.github.io/0.12/index.html) as a test runner.
+* [Mocha](http://mochajs.org) as a test framework.
+* [Chai](http://chaijs.com) as assertion library
+* [PhantomJS](http://phantomjs.org) or [Chrome](https://www.google.com/chrome/browser/desktop/index.html) as test environments. PhantomJS is needed for headless development and testing.
+
+Diskussion of these fools would be beyond the scope of this text. Here just a description of the setup:
+
+Most of the tools are listed in the `devDependencies`section of `package.json`. Therefore all are installed, if you simply type `npm install` from the webelexis-base directory. You can make life a bit easier, if you add manually `npm install -g karma-cli`. 
+
+run the test environment with
+
+`karma start karma_cfg.js`
+
+and run the test suite with
+
+`karma run`
+
+All javascript tests are located in `src/test/resources/web`
+
+note: tests can only run after `npm build:client`since tests work on release files.
