@@ -5,7 +5,7 @@ As a project grows, testing becomes more and more important. In Webelexis, we us
 * [Chai](http://chaijs.com) as assertion library
 * [PhantomJS](http://phantomjs.org) or [Chrome](https://www.google.com/chrome/browser/desktop/index.html) as test environments. PhantomJS is needed for headless development and testing.
 
-Diskussion of these fools would be beyond the scope of this text. Here just a description of the setup:
+Diskussion of these tools would be beyond the scope of this text. Here just a description of the setup:
 
 Most of the tools are listed in the `devDependencies`section of `package.json`. Therefore all are installed, if you simply type `npm install` from the webelexis-base directory. You can make life a bit easier, if you add manually `npm install -g karma-cli`. 
 
