@@ -3,6 +3,7 @@ As a project grows, testing becomes more and more important. In Webelexis, we us
 * [karma](http://karma-runner.github.io/0.12/index.html) as a test runner.
 * [Mocha](http://mochajs.org) as a test framework.
 * [Chai](http://chaijs.com) as assertion library
+* [Sinon](http://sinonjs.org) for stubs, mocks and spies
 * [PhantomJS](http://phantomjs.org) or [Chrome](https://www.google.com/chrome/browser/desktop/index.html) as test environments. PhantomJS is needed for headless development and testing.
 
 Diskussion of these tools would be beyond the scope of this text. Here just a description of the setup:
@@ -20,3 +21,5 @@ and run the test suite with
 All javascript tests are located in `src/test/resources/web`
 
 note: tests can only run after `npm build:client`since tests work on release files.
+
+To run Tests within a continuous integration suite, see [here](http://karma-runner.github.io/0.12/plus/jenkins.html) as an example for Jenkins (some others are also supported)
