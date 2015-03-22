@@ -11,7 +11,7 @@ Webelexis can be build and run on [[Linux|Linux environment]], [[Mac|Mac environ
 * A Browser to run and debug the client side code. I recommend [Google Chrome]
 (https://www.google.com/chrome/browser/desktop/index.html)
 * A working and Running Elexis Server, either Mysql or PostgreSQL based.
-* [gradle](https://gradle.org).
+* [npm](https://www.npmjs.com/).
 * [Vert.x](http://vertx.io) 
 * [MongoDB](http://www.mongodb.org)
 
@@ -30,20 +30,18 @@ Next step: find the langs.properties file in your vert.x configuration directory
 Then, try an an initial download and launch:
 
      git clone https://github.com/rgwch/webelexis.git webelexis
-     cd webelexis/webelexis-agenda
-     gradle runMod
+     cd webelexis/webelexis-base
+     npm install
 
 On first launch, this will take some time do download dependencies.
 
-After compiling, gradle will complain that there is no conf.json. Copy config_sample.json to conf.json and edit the entries. Make sure to produce a valid JSON file. You can paste it into [jsonlint](http://jsonlint.com) to check.
+Copy config_minimal.json to conf.json and edit the entries. (use config_sample.json as a guide to the entries) Make sure to produce a valid JSON file. You can paste it into [jsonlint](http://jsonlint.com) to check.
 
-Run again 'gradle runMod' and now it should launch the Server modules. Start your favorite browser and point it to localhost:2015. You should see an empty webelexis Agenda. (2015 ist the default port for Webelexis, which happens to be also the year, when Webelexis was launched. Of course you can always define a different port.)
+now launch webelexis:
 
- 
-#### troubleshooting
-"ch.webelexis.agenda.Server not found" - you have probably not the correct java version. Check java -version.
-If you still have trouble, try 'gradle clean', 'gradle compile' and 'gradle runMod'
-Give it some time. On first launch (and always after 'gradle clean'), it loads referenced modules silently in the background. This are quite large amounts and depending on your network speed, it might take 5 minutes or more, until all modules are ready.
+    npm start
+
+Start your favorite browser and point it to localhost:2015. You should see the webelexis Agenda. (2015 ist the default port for Webelexis, which happens to be also the year, when Webelexis was launched. Of course you can always define a different port.)
 
 ### Authorization
 If you want authenticate users, you'll need your mongodb server running. If it is not already launched, try
