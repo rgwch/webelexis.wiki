@@ -9,6 +9,10 @@ Since there are many Linux distros around, I can't describe the setup for all of
     sudo apt-get install oracle-java8-installer
     sudo apt-get install git
     sudo apt-get install mongodb
+    sudo apt-get install python-software-properties
+    sudo apt-add-repository ppa:chris-lea/node.js
+    sudo apt-get update
+    sudo apt-get install nodejs
 
 Then follow the instructions [here](http://vertx.io/install.html) to install Vert.x
 
@@ -18,6 +22,7 @@ Then follow the instructions [here](http://vertx.io/install.html) to install Ver
     sudo pacman -S jdk8-openjdk
     sudo pacman -S git
     sudo pacman -S mongodb
+    sudo pacman -S nodejs
     yaourt -S vertx
 
 Notes: 
