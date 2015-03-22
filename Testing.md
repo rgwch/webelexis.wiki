@@ -16,7 +16,7 @@ run the test environment with
 
 and run the test suite with
 
-`karma run`
+`karma run`  (from a different console)
 
 All javascript tests are located in `src/test/resources/web`
 
