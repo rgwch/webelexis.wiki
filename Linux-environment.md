@@ -8,7 +8,6 @@ Since there are many Linux distros around, I can't describe the setup for all of
     sudo apt-get update
     sudo apt-get install oracle-java8-installer
     sudo apt-get install git
-    sudo apt-get install gradle
     sudo apt-get install mongodb
 
 Then follow the instructions [here](http://vertx.io/install.html) to install Vert.x
@@ -18,7 +17,6 @@ Then follow the instructions [here](http://vertx.io/install.html) to install Ver
     sudo pacman -Syu
     sudo pacman -S jdk8-openjdk
     sudo pacman -S git
-    yaourt -S gradle
     sudo pacman -S mongodb
     yaourt -S vertx
 
