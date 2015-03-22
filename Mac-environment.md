@@ -3,7 +3,6 @@ Install Java 8. Apple doesn't support this anymore directly, so you have to get 
 I strongly recommend installing [homebrew](http://brew.sh) on your Mac before starting. Things then become much easier:
 
     brew install git
-    brew install gradle
     brew install vertx
     brew install mongo
     brew install node
