@@ -10,11 +10,18 @@
 
 Download [vert.x](http://vertx.io/downloads.html) and unzip it into any suitable directory. 
 
-     echo export VERTX_HOME=path-to-vertx-directory >>~/.bashrc
-     echo export PATH=$PATH:$VERTX_HOME/bin >>~/.bashrc
-     echo export VERTX_MODS=$VERTX_HOME/mods >>~/.bashrc
-     source ~/.bashrc
-     mkdir $VERTX_HOME/mods
+add the following lines to `/Users/<your name>/.bashrc`
+     export VERTX_HOME=path-to-vertx-directory
+     export PATH=$PATH:$VERTX_HOME/bin
+     export VERTX_MODS=$VERTX_HOME/mods
+
+open the file `$VERTX_HOME/conf/langs.properties`and change the line
+
+    scala=io.vertx~lang-scala~1.0.0:org.vertx.scala.platform.impl.ScalaVerticleFactory
+to
+    scala=io.vertx~lang-scala_2.10~1.1.0-M1:org.vertx.scala.platform.impl.ScalaVerticleFactory
+
+    mkdir $VERTX_HOME/mods
 
 ### Install build tools
 
