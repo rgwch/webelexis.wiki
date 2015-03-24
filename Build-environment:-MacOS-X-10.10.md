@@ -1,8 +1,8 @@
 // Java 
-http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html
+[http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html](http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html)
 
 // Homebrew
-ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
+`ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"`
 
 // Server environment
 brew install git
@@ -14,11 +14,10 @@ brew install node
 brew install node
 
 // IDE/Editor
-Eclipse: 
-https://www.eclipse.org/downloads/download.php?file=/technology/epp/downloads/release/luna/SR2/eclipse-jee-luna-SR2-macosx-cocoa-x86_64.tar.gz
+Eclipse [(JEE recommended)](https://www.eclipse.org/downloads/download.php?file=/technology/epp/downloads/release/luna/SR2/eclipse-jee-luna-SR2-macosx-cocoa-x86_64.tar.gz)
 
 Brackets:
-http://brackets.io
+[http://brackets.io](http://brackets.io)
 
 // Optional: Compile tool
-https://incident57.com/codekit/
+[Codekit](https://incident57.com/codekit/)
