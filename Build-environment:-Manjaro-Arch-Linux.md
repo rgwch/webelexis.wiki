@@ -2,7 +2,7 @@
 
     sudo pacman -S yaourt
 
-### Install build environment 
+### Install build tools
 
      sudo pacman -S jdk8-openjdk
      sudo pacman -S git
