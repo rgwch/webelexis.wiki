@@ -17,11 +17,11 @@ add the following lines to `/Users/<your name>/.bashrc`
 
 open the file `$VERTX_HOME/conf/langs.properties`and change the line
 
-    scala=io.vertx~lang-scala~1.0.0:org.vertx.scala.platform.impl.ScalaVerticleFactory
-to
-    scala=io.vertx~lang-scala_2.10~1.1.0-M1:org.vertx.scala.platform.impl.ScalaVerticleFactory
+     scala=io.vertx~lang-scala~1.0.0:org.vertx.scala.platform.impl.ScalaVerticleFactory
+            to
+     scala=io.vertx~lang-scala_2.10~1.1.0-M1:org.vertx.scala.platform.impl.ScalaVerticleFactory
 
-    mkdir $VERTX_HOME/mods
+
 
 ### Install build tools
 
