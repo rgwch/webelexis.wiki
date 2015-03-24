@@ -4,18 +4,18 @@
 
 // Homebrew
 
-`ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"`
+    ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
 
 // Server environment
 
-brew install git
-brew install vertx
-brew install mongo
-brew install node
+    brew install git
+    brew install vertx
+    brew install mongo
+    brew install node
 
 // Client environemnt
 
-brew install node
+    brew install node
 
 // IDE/Editor
 
