@@ -1,12 +1,12 @@
-// Java 
+### Install Java
 
 [http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html](http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html)
 
-// Homebrew
+### Install Homebrew
 
     ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
 
-// vert.x
+### Install vert.x
 
 Download [vert.x](http://vertx.io/downloads.html) and unzip it into any suitable directory. 
 
@@ -16,14 +16,14 @@ Download [vert.x](http://vertx.io/downloads.html) and unzip it into any suitable
      source ~/.bashrc
      mkdir $VERTX_HOME/mods
 
-// build tools
+### Install build tools
 
     brew install git
     brew install vertx
     brew install mongo
     brew install node
 
-// IDE/Editor
+### Install IDE/editors as needed
 
 Eclipse [(JEE recommended)](https://www.eclipse.org/downloads/download.php?file=/technology/epp/downloads/release/luna/SR2/eclipse-jee-luna-SR2-macosx-cocoa-x86_64.tar.gz)
 
@@ -31,6 +31,6 @@ Brackets:
 
 [http://brackets.io](http://brackets.io)
 
-// Optional: Compile tool
+### Optional Compile tool 
 
 [Codekit](https://incident57.com/codekit/)
