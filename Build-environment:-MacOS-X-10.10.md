@@ -12,7 +12,7 @@ Download [vert.x](http://vertx.io/downloads.html) and unzip it into any suitable
 
      echo export VERTX_HOME=path-to-vertx-directory >>~/.bashrc
      echo export PATH=$PATH:$VERTX_HOME/bin >>~/.bashrc
-     echo export VERTX_MODS=$VERTX_HOME/mods
+     echo export VERTX_MODS=$VERTX_HOME/mods >>~/.bashrc
      source ~/.bashrc
      mkdir $VERTX_HOME/mods
 
