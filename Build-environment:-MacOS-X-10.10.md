@@ -26,7 +26,6 @@ open the file `$VERTX_HOME/conf/langs.properties`and change the line
 ### Install build tools
 
     brew install git
-    brew install vertx
     brew install mongo
     brew install node
 
