@@ -18,7 +18,9 @@ open the file `$VERTX_HOME/conf/langs.properties`and change the line
      scala=io.vertx~lang-scala_2.10~1.1.0-M1:org.vertx.scala.platform.impl.ScalaVerticleFactory
 
 ### Install build tools
-
+     
+     sudo apt-get install mongodb
+     sudo apt-get install git
      sudo apt-get install software-properties-common
      sudo apt-get install python-software-properties
      sudo apt-add-repository ppa:chris-lea/node.js
@@ -27,5 +29,4 @@ open the file `$VERTX_HOME/conf/langs.properties`and change the line
 
 Warning: "apt-get install nodejs" from the original ubuntu repository (i.e. WITHOUT previously adding chris lea's PPA) did not work on my system. Instead it produced a "weird error" (indeed, this was npm's error message).
 
-     sudo apt-get install mongodb
-     sudo apt-get install git
+    
