@@ -1,5 +1,7 @@
 ### install java
 
+     sudo apt-get install openjdk-7-jdk
+
 ### Install vert.x
 
 Download [vert.x](http://vertx.io/downloads.html) and unzip it into any suitable directory. 
