@@ -12,9 +12,10 @@ add the following lines to ~/.bashrc:
     export VERTX_MODS=$VERTX_HOME/mods
 
 edit the file `$VERTX_HOME/langs.properties and change the line
-     scala=io.vertx~lang-scala~1.0.0:org.vertx.scala.platform.impl.ScalaVerticleFactory
+
+      scala=io.vertx~lang-scala~1.0.0:org.vertx.scala.platform.impl.ScalaVerticleFactory
         to
-     scala=io.vertx~lang-scala_2.10~1.1.0-M1:org.vertx.scala.platform.impl.ScalaVerticleFactory
+      scala=io.vertx~lang-scala_2.10~1.1.0-M1:org.vertx.scala.platform.impl.ScalaVerticleFactory
 
 ### Install build tools
 
