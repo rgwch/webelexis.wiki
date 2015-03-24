@@ -6,15 +6,21 @@
 
     ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
 
-// Server environment
+// vert.x
+
+Download [vert.x](http://vertx.io/downloads.html) and unzip it into any suitable directory. 
+
+     echo export VERTX_HOME=path-to-vertx-directory >>~/.bashrc
+     echo export PATH=$PATH:$VERTX_HOME/bin >>~/.bashrc
+     echo export VERTX_MODS=$VERTX_HOME/mods
+     source ~/.bashrc
+     mkdir $VERTX_HOME/mods
+
+// build tools
 
     brew install git
     brew install vertx
     brew install mongo
-    brew install node
-
-// Client environemnt
-
     brew install node
 
 // IDE/Editor
