@@ -7,9 +7,10 @@
 Download recent [vert.x](http://vertx.io) and untar in a suitable directory
 
 add the following lines to ~/.bashrc:
-    export VERTX_HOME=path-to-vertx-directory
-    export PATH=$PATH:$VERTX_HOME/bin
-    export VERTX_MODS=$VERTX_HOME/mods
+
+     export VERTX_HOME=path-to-vertx-directory
+     export PATH=$PATH:$VERTX_HOME/bin
+     export VERTX_MODS=$VERTX_HOME/mods
 
 edit the file `$VERTX_HOME/langs.properties and change the line
 
