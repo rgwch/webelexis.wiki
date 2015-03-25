@@ -13,4 +13,4 @@ Webelexis, being primarily a hobby project and a playground for me, tries to dev
 
 * Allow a soft migration. The user should be able to use the legacy system in parallel. ([[Why?|Why soft migration]])
 
-If you'd like to be part of this, you're welcome. Probably you would like to check the most important [[tasks|Tasks]] first? Or jump immediately into setting up your [[build system|Build]]?
+If you'd like to be part of this, you're welcome. If you want to learn more about the software components used in Webelexis, please look [[here|Decisions]]. Probably you would like to check the most important [[tasks|Tasks]] first? Or jump immediately into setting up your [[build system|Build]]?
