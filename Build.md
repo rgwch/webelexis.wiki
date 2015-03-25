@@ -43,7 +43,7 @@ Then launch the mongo db console,  and insert your first user:
 
     mongo
     use webelexis
-    db.users.insert({username: "someName", password: "yourSecretPassword"})
+    db.users.insert({username: "someName", password: "yourSecretPassword", roles=["admin"]})
 
 That's all. Notice that, other than with traditional databases, you had not to setup any tables, schemas etc. If you want to check what you've just inserted, try, still from the mongo console:
 
