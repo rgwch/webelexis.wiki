@@ -58,5 +58,6 @@ There are a number of libraries to achieve these tasks. After some looking aroun
 Webelexis does not enforce this environment. This is just the starting point I chose for myself. You can build client side code however you like. The only requirement is: It must communicate via the Vert.x EventBus. (which means not more, than you have to include vertxbus.js and sockjs.js and require the vert.eventbus. That's all) 
 
 (For an even more elaborate discussion of this topic, read [[here|Web UI]])
+
 ----
 If you read until here, you are ready to [[setup your developing environment|Build]] for Webelexis.
