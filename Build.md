@@ -33,6 +33,23 @@ Then check if launching the whole system works:
      
 This will first run build:client, then build and launch the server. You should then be able to point your browser to `localhost:2015`and see the life version of webelexis.
 
+### Authentication
+
+If you want authenticate users (though not mandatory at this time), you'll need your mongodb server running. If it is not already launched, try
+
+     mongod --dbpath <your favorite database directory>
+
+Then launch the mongo db console,  and insert your first user:
+
+    mongo
+    use webelexis
+    db.users.insert({username: "someName", password: "yourSecretPassword"})
+
+That's all. Notice that, other than with traditional databases, you had not to setup any tables, schemas etc. If you want to check what you've just inserted, try, still from the mongo console:
+
+   db.users.find()
+
+The username and the password you provided will now be an authenticated user of the webelexis agenda.
 
     
 ### Folder layout
