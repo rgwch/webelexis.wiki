@@ -31,7 +31,7 @@ Then check if launching the whole system works:
 
      npm start
      
-This will first run build:client, then build and launch the server. You should then be able to point your browser to `localhost:2015`and see the life version auf webelexis (which is not much at this time).
+This will first run build:client, then build and launch the server. You should then be able to point your browser to `localhost:2015`and see the life version of webelexis.
 
 
     
