@@ -28,4 +28,4 @@ To run Tests within a continuous integration suite, see [here](http://karma-runn
 
 ### Server side
 
-Junit4. Tests are located in src/test/<programming language>, e.g. src/test/java or src/test/ruby 
+Junit4. Tests are located in src/test/\<programming language\>, e.g. src/test/java or src/test/ruby 
