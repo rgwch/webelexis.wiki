@@ -29,7 +29,7 @@ It is difficult to create a layout which is equally useful for small and big scr
 Besides this basic layout, bootstrap offers lots of CSS goodies and components.
 
 ## HTML
-Some people really like writing HTML. I don't. There are too many < and > and / around to write quickly and it is difficult to see what happens without loading the page into the browser. On the other hand, there are WYSIWYG editors for HTNL where you don't see what happens under the hood and where it is difficult to make predictable layouts. And it is difficult to use a tool like bootstrap with a WYSIWYG editor.
+Some people really like writing HTML. I don't. There are too many < and > and / around to write quickly and it is difficult to see what happens without loading the page into the browser. On the other hand, there are WYSIWYG editors for HTML where you don't see what happens under the hood and where it is difficult to make predictable layouts. And it is difficult to use a tool like bootstrap with a WYSIWYG editor.
 
 There is a better (in my opinion) solution: [Jade](http://jade-lang.com). Jade is a terse, concise language and a compiler to produce plain HTML from easy readable templates. 
 
