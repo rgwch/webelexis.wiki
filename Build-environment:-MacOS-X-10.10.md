@@ -11,9 +11,10 @@
 Download [vert.x](http://vertx.io/downloads.html) and unzip it into any suitable directory. 
 
 add the following lines to `/Users/<your name>/.profile`
-     export VERTX_HOME=path-to-vertx-directory
-     export PATH=$PATH:$VERTX_HOME/bin
-     export VERTX_MODS=$VERTX_HOME/mods
+
+      export VERTX_HOME=path-to-vertx-directory
+      export PATH=$PATH:$VERTX_HOME/bin
+      export VERTX_MODS=$VERTX_HOME/mods
 
 open the file `$VERTX_HOME/conf/langs.properties`and change the line
 
