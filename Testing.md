@@ -1,5 +1,7 @@
 As a project grows, testing becomes more and more important. In Webelexis, we use the following tools:
 
+### Client side
+
 * [karma](http://karma-runner.github.io/0.12/index.html) as a test runner.
 * [Mocha](http://mochajs.org) as a test framework.
 * [Chai](http://chaijs.com) as assertion library
@@ -23,3 +25,7 @@ All javascript tests are located in `src/test/resources/web`
 note: tests can only run after `npm build:client`since tests work on release files.
 
 To run Tests within a continuous integration suite, see [here](http://karma-runner.github.io/0.12/plus/jenkins.html) as an example for Jenkins (some others are also supported)
+
+### Server side
+
+Junit4. Tests are located in src/test
