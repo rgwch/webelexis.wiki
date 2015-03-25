@@ -1,7 +1,7 @@
-### Install Yaourt
-
-    sudo pacman -S yaourt
-
+### Install Java
+   
+     sudo pacman -S jdk8-openjdk
+  
 ### Install vert.x
 
 Download recent [vert.x](http://vertx.io) and untar in a suitable directory
@@ -20,11 +20,14 @@ edit the file `$VERTX_HOME/langs.properties and change the line
 
 ### Install build tools
 
-     sudo pacman -S jdk8-openjdk
      sudo pacman -S git
      sudo pacman -S mongodb
      sudo pacman -S nodejs
   
+Notes: 
+* if an installer complains about a missing "strip" program: install 'binutils' first: `sudo pacman -S binutils`
+* on some minimal Arch/Manjaro Linuxes (e.g. Manjaro Netinstall), your will also miss 'fakeroot'. Install it with `sudo pacman -S fakeroot`
+
 ### IDE and/or editor as needed
 
 [Eclipse](http://www.eclipse.org)
