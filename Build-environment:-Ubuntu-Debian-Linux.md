@@ -6,7 +6,7 @@
 
 Download [vert.x](http://vertx.io/downloads.html) and unzip it into any suitable directory. 
 
-add the following lines to `/Users/<your name>/.profile`
+add the following lines to `/home/<your name>/.profile`
      
      export VERTX_HOME=path-to-vertx-directory
      export PATH=$PATH:$VERTX_HOME/bin
