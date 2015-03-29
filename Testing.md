@@ -24,8 +24,8 @@ All javascript tests are located in `src/test/resources/web`
 
 note: tests can only run after `npm build:client`since tests work on release files.
 
-To run Tests within a continuous integration suite, see [here](http://karma-runner.github.io/0.12/plus/jenkins.html) as an example for Jenkins (some others are also supported)
-
+* To run Tests within a continuous integration suite, see [here](http://karma-runner.github.io/0.12/plus/jenkins.html) as an example for Jenkins (some others are also supported)
+* To recompile and test after every file change and save, use `npm run watch`. This watches the source directories and launches processing and testing as needed.
 ### Server side
 
 Junit4. Tests are located in src/test/\<programming language\>, e.g. src/test/java or src/test/ruby.
