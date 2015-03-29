@@ -32,5 +32,6 @@ note: tests can only run after `npm build:client`since tests work on release fil
 Junit4. Tests are located in src/test/\<programming language\>, e.g. src/test/java or src/test/ruby.
 
 At this time, Server side testing is not possible without a "real" database connection (no mocks created up to now).
-The supplied tests will use the same cfglocal.json as normal in normal [[run mode|Build]].
+The supplied tests will use the same cfglocal.json as in normal [[run mode|Build]]. They will only read-access the database.
+
 Download junit-4.x.jar and hamcrest-core-1.x.jar and copy them to a suitable directory. Let $JUNIT_HOME point to that directory. Make sure, $VERTX_HOME is set correctly. If everything is okay, you should be able to run the full test suite with `npm run test:server`from the webelexis-base directory. 
