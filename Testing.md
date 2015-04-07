@@ -26,6 +26,7 @@ note: tests can only run after `npm build:client`since tests work on release fil
 
 * To run Tests within a continuous integration suite, see [here](http://karma-runner.github.io/0.12/plus/jenkins.html) as an example for Jenkins (some others are also supported)
 * To recompile and test after every file change and save, use `npm run watch`. This watches the source directories and launches processing and testing as needed.
+* To run all client side tests once, use `npm start test:client`
 
 ### Server side
 
@@ -34,4 +35,4 @@ Junit4. Tests are located in src/test/\<programming language\>, e.g. src/test/ja
 At this time, Server side testing is not possible without a "real" database connection (no mocks created up to now).
 The supplied tests will use the same cfglocal.json as in normal [[run mode|Build]]. They will only read-access the database.
 
-Download junit-4.x.jar and hamcrest-core-1.x.jar and copy them to a suitable directory. Let $JUNIT_HOME point to that directory. Make sure, $VERTX_HOME is set correctly. If everything is okay, you should be able to run the full test suite with `npm run test:server`from the webelexis-base directory. 
+Download junit-4.x.jar and hamcrest-core-1.x.jar and copy them to a suitable directory. Let $JUNIT_HOME point to that directory. Make sure, $VERTX_HOME is set correctly. If everything is okay, you should be able to run the full test suite with `npm run test:all`from the webelexis-base directory. 
