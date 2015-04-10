@@ -1,0 +1,3 @@
+Webelexis uses a role based authorization model: A user has one or more roles, and a resource has exactly one required role. A User has access to a resource only if they have a role matching the required role of that resource.
+
+Roles are simply strings. Only one of them is predefined: "guest". An anonymous user or a user without credential always has the role "guest". All other roles are defined in the cfglocal.json of the server.
