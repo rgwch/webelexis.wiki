@@ -1,3 +1,16 @@
+### Authorization model
+
 Webelexis uses a role based authorization model: A user has one or more roles, and a resource has exactly one required role. A User has access to a resource only if they have a role matching the required role of that resource.
 
-Roles are simply strings. Only one of them is predefined: "guest". An anonymous user or a user without credential always has the role "guest". All other roles are defined in the cfglocal.json of the server.
+Roles are simply strings. Only one of them is predefined: "guest". An anonymous user or a user without credentials always has the role "guest". All other roles are defined in the cfglocal.json of the server.
+
+### Authentication
+
+Authentication of users happens via local login or "SignIn with google". In the latter case the users remains logged in even between computer shutdowns until the "google sign in" token expires or they log out explicitly.
+In both cases a user account on the server must exist before login is possible. There is no option to create a user account from the client side (due to the nature of webelexis, the number of authorized user ist limited anyway and a manual check if a given person should have access rights is required in any case). So the administrator must create user accounts manually on the server side.
+
+In case of a local account, a username and a password are required. In case of a google account, the e-mail-address of the google account is the webelexis username.
+
+### User management
+
+User accounts are held in a mongo database
