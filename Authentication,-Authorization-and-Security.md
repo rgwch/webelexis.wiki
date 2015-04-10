@@ -4,6 +4,18 @@ Webelexis uses a role based authorization model: A user has one or more roles, a
 
 Roles are simply strings. Only one of them is predefined: "guest". An anonymous user or a user without credentials always has the role "guest". All other roles are defined in the cfglocal.json of the server.
 
+Example:
+
+        "patient":{
+	   "icpc-problems": true,   // load problem list (Plugin ICPC is installed)
+    	   "stickynotes": true,	    // load sticky notes (Plugin "haftnotizen" is installed)
+    	   "stickers": true,	    // load stickers
+    	   "prescriptions": true,   // load prescriptions
+    	   "lab": true,		    // load lab values
+	   "role":"user"            // required role to use this module
+	}
+
+
 ### Authentication
 
 Authentication of users happens via local login or "SignIn with google". In the latter case the users remains logged in even between computer shutdowns until the "google sign in" token expires or they log out explicitly.
