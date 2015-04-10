@@ -23,6 +23,12 @@ In both cases a user account on the server must exist before login is possible. 
 
 In case of a local account, a username and a password are required. In case of a google account, the e-mail-address of the google account is the webelexis username.
 
+To enable "Sign in with Google", a valid Google ClientID must be set in the section "bridge" of cfglocal.json. If no such ID is given, no "Sign in with Google" Button is created and the protocol to authenticate users with Google is disabled.
+
+Example:
+
+     "googleID": "3aa2352634636aasf.apps.googleusercontent.com"
+
 ### User management
 
 User accounts are held in a [mongo](http://www.mongodb.org) database. Installing a mongodb server is trivial (`brew install mongo` on Mac, `sudo pacman -S mongodb` in Arch Linux, `sudo apt-get install mongodb` in Ubuntu, installer in Windows). 
@@ -40,4 +46,27 @@ The system will encrypt the password on first use, and will store only encrypted
 
 ### Security
 
+#### Encryption
+
 Since Webelexis does not encrypt data transfer, connection should only go via secure paths (connect via https or through VPN) Setup of the webelexis server to use https is quite [easy](http://vertx.io/core_manual_java.html#https-servers). The only problem is that browsers will complain about self signed certificates (which should not really be an issue if administrator and users are knowing each other which is usually the case in the field Webelexis is made for.)
+
+#### Protection
+
+The "bridge" section in cfglocal.json defines, which messages are accepted via the http server (for messages between Webelexis parts within the same LAN, no restrictions apply).
+
+Example:
+
+        "inOK": [ // allowed inbound messages (all other will be blocked)
+            {
+                "address": "ch.webelexis.session.login"
+            }, {
+                "address": "ch.webelexis.session.logout"
+            }, {
+                "address": "ch.webelexis.publicagenda"
+            },{
+                "address": "ch.webelexis.privateagenda"
+            }, {
+        	"address": "ch.webelexis.patient"
+        	}
+            ], // allowed outbound messages
+            "outOK": [],
