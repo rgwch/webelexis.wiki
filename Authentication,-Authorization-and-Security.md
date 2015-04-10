@@ -25,7 +25,8 @@ In case of a local account, a username and a password are required. In case of a
 
 ### User management
 
-User accounts are held in a [mongo](http://www.mongodb.org) database. Installing a mongodb server is trivial. User accounts can be created from the mongodb shell:
+User accounts are held in a [mongo](http://www.mongodb.org) database. Installing a mongodb server is trivial (`brew install mongo` on Mac, `sudo pacman -S mongodb` in Arch Linux, `sudo apt-get install mongodb` in Ubuntu, installer in Windows). 
+User accounts can be created from the mongodb shell:
 
     mongo
     use webelexis
@@ -36,5 +37,4 @@ or, in case of a local account:
     db.users.insert({"username": "someone", "password":"something", "roles":["user", "editor"]})
 
 The system will encrypt the password on first use, and will store only encrypted passwords if the user applies a "change password" request.
-
 
