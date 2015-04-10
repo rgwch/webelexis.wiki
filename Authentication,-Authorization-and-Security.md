@@ -7,12 +7,12 @@ Roles are simply strings. Only one of them is predefined: "guest". An anonymous 
 Example:
 
         "patient":{
-	   "icpc-problems": true,   // load problem list (Plugin ICPC is installed)
-    	   "stickynotes": true,	    // load sticky notes (Plugin "haftnotizen" is installed)
-    	   "stickers": true,	    // load stickers
-    	   "prescriptions": true,   // load prescriptions
-    	   "lab": true,		    // load lab values
-	   "role":"user"            // required role to use this module
+           "icpc-problems": true,   // load problem list (Plugin ICPC is installed)
+            "stickynotes": true,    // load sticky notes (Plugin "haftnotizen" is installed)
+            "stickers": true,	    // load stickers
+            "prescriptions": true,  // load prescriptions
+            "lab": true,            // load lab values
+            "role":"user"           // required role to use this module
 	}
 
 
