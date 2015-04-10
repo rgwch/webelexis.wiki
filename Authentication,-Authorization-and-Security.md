@@ -23,7 +23,7 @@ In both cases a user account on the server must exist before login is possible. 
 
 In case of a local account, a username and a password are required. In case of a google account, the e-mail-address of the google account is the webelexis username.
 
-To enable "Sign in with Google", a valid Google ClientID must be set in the section "bridge" of cfglocal.json. If no such ID is given, no "Sign in with Google" Button is created and the protocol to authenticate users with Google is disabled.
+To enable "Sign in with Google", a valid [Google ClientID](https://developers.google.com) must be set in the section "bridge" of cfglocal.json. If no such ID is given, no "Sign in with Google" Button is created and the protocol to authenticate users with Google is disabled.
 
 Example:
 
