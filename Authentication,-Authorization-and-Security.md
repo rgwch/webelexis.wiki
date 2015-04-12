@@ -46,7 +46,7 @@ The system will encrypt the password on first use, and will store only encrypted
 
 If users create an account via the web interface, they will be attributed the role "defaultRole" as specified in the cfg local.json. Changing roles is only possible directly via the mongo database this time:
 
-    db.users.update{{username="username"},{$set: {roles=["user","arzt","patient"]}}}
+    db.users.update{{username: "username"},{$set: {roles: ["user","arzt","patient"]}}}
 
 ### Security
 
