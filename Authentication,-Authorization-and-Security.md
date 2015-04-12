@@ -19,7 +19,7 @@ Example:
 ### Authentication
 
 Authentication of users happens via local login or "SignIn with google". In the latter case the users remains logged in even between computer shutdowns until the "google sign in" token expires or they log out explicitly.
-In both cases a user account on the server must exist before login is possible. There is no option to create a user account from the client side (due to the nature of webelexis, the number of authorized user ist limited anyway and a manual check if a given person should have access rights is required in any case). So the administrator must create user accounts manually on the server side.
+In both cases a user account on the server must exist before login is possible. 
 
 In case of a local account, a username and a password are required. In case of a google account, the e-mail-address of the google account is the webelexis username.
 
@@ -43,6 +43,10 @@ or, in case of a local account:
     db.users.insert({"username": "someone", "password":"something", "roles":["user", "editor"]})
 
 The system will encrypt the password on first use, and will store only encrypted passwords if the user applies a "change password" request.
+
+If users create an account via the web interface, they will be attributed the role "defaultRole" as specified in the cfg local.json. Changing roles is only possible directly via the mongo database this time:
+
+    db.users.update{{username="username"},{$set: {roles=["user","arzt","patient"]}}}
 
 ### Security
 
