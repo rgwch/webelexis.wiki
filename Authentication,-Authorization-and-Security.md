@@ -63,14 +63,19 @@ Example:
         "inOK": [ // allowed inbound messages (all other will be blocked)
             {
                 "address": "ch.webelexis.session.login"
-            }, {
+            },
+            {
                 "address": "ch.webelexis.session.logout"
-            }, {
+            },
+            {
                 "address": "ch.webelexis.publicagenda"
-            },{
+            },
+            {
                 "address": "ch.webelexis.privateagenda"
-            }, {
-        	"address": "ch.webelexis.patient"
-        	}
-            ], // allowed outbound messages
-            "outOK": [],
+            },
+            {
+                "address_re": "ch.webelexis.patient.\\w+"
+            }
+         ], 
+         "outOK": [   // allowed outbound messages: none
+              ],
