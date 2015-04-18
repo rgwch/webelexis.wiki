@@ -52,7 +52,7 @@ If users create an account via the web interface, they will be attributed the ro
 
 #### Encryption
 
-Since Webelexis does not encrypt data transfer, connection should only go via secure paths (connect via https or through VPN) Setup of the webelexis server to use https is quite [easy](http://vertx.io/core_manual_java.html#https-servers). The only problem is that browsers will complain about self signed certificates (which should not really be an issue if administrator and users are knowing each other which is usually the case in the field Webelexis is made for.)
+Since Webelexis does not encrypt data transfer, connection should only go via secure paths (connect via https or through VPN) Setup of the webelexis server to use TLS/SSL is quite [easy](http://vertx.io/core_manual_java.html#https-servers). Note that you can configure client authentication, too, so that only known clients can connect. The only problem is that browsers will complain about self signed certificates (which should not really be an issue if administrator and users are knowing each other which is usually the case in the field Webelexis is made for.)
 
 #### Protection
 
