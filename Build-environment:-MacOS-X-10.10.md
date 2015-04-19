@@ -36,7 +36,7 @@ Eclipse [(JEE recommended)](https://www.eclipse.org/downloads/download.php?file=
 
 Atom: (recommended)
 
-[http://atom.io](http://brackets.io)
+[http://atom.io](http://atom.io)
 
 Brackets: (somewhat simpler and sleeker, but less powerful than atom)
 
