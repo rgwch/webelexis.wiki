@@ -36,11 +36,11 @@ Eclipse [(JEE recommended)](https://www.eclipse.org/downloads/download.php?file=
 
 Atom: (recommended)
 
-[http://atom.io](http://atom.io)
+[http://atom.io](http://atom.io)  (and don't forget to install the Jade plugin)
 
 Brackets: (somewhat simpler and sleeker, but less powerful than atom)
 
-[http://brackets.io](http://brackets.io)
+[http://brackets.io](http://brackets.io) (There is also a Jade plugin available)
 
 ### Optional Compile tool 
 
