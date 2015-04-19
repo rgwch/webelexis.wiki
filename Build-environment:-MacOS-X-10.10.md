@@ -34,7 +34,11 @@ open the file `$VERTX_HOME/conf/langs.properties`and change the line
 
 Eclipse [(JEE recommended)](https://www.eclipse.org/downloads/download.php?file=/technology/epp/downloads/release/luna/SR2/eclipse-jee-luna-SR2-macosx-cocoa-x86_64.tar.gz)
 
-Brackets:
+Atom: (recommended)
+
+[http://atom.io](http://brackets.io)
+
+Brackets: (somewhat simpler and sleeker, but less powerful than atom)
 
 [http://brackets.io](http://brackets.io)
 
