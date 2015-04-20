@@ -53,7 +53,7 @@ For the development of the server side code, I use [eclipse](http://www.eclipse.
 * [linter](https://atom.io/packages/linter) to check syntax while typing
 * [save-commands](https://atom.io/packages/save-commands) to compile files on the fly on each save.
  
-If you prefer an editor, there's another way to do almost the same:
+If you prefer a different editor, there's another way to do almost the same:
 
 * 'npm run watch' watches the source directories and recompiles after a file changes
 
