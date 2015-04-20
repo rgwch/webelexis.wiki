@@ -21,7 +21,7 @@ Checkout webelexis and let npm fetch and install all you need:
     
 Try it out with:
     
-	npm run build:client
+	npm run build-client
 
 And point your favorite browser to dist/web/index.html. Of course, not much will happen here. But if everything was okay, you should see the main-menu structure of webelexis.
 
@@ -72,10 +72,10 @@ The username and the password you provided will now be an authenticated user of 
 * npm run  - overview over defined tasks
 * npm run env  - overview over the build environment
 * npm run clean - remove the "dist" folder and all subdirs
-* npm run build:client - create the clients side of the webelexis project and copy all to the "dist/web" folder
+* npm run build-client - create the clients side of the webelexis project and copy all to the "dist/web" folder
 * npm run verticle - copy and run the server side application
 * npm start - rebuild all and start the server ($VERTX_HOME must be set correctly)
-* npm run build:module - create and install ch.webelexis~base-module~x.y.z as a vert.x module in the system ($VERTX_HOME and $VERTX_MODS must be set correctly)
-* npm run build:jar - create a self-contained jar (needs no vertx installation to run)
-* npm run build:zip - create a fat jar as before, and create a zipped module (can be run with `vertx runzip <name>`)
+* npm run build-module - create and install ch.webelexis~base-module~x.y.z as a vert.x module in the system ($VERTX_HOME and $VERTX_MODS must be set correctly)
+* npm run build-jar - create a self-contained jar (needs no vertx installation to run)
+* npm run build-zip - create a fat jar as before, and create a zipped module (can be run with `vertx runzip <name>`)
 * npm run watch - rebuild all and then watch source directories. If any file changes, recompile it and run the test suite.
