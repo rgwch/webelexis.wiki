@@ -25,7 +25,7 @@ Try it out with:
 
 And point your favorite browser to dist/web/index.html. Of course, not much will happen here. But if everything was okay, you should see the main-menu structure of webelexis.
 
-If this works, copy `webelexis-base/src/main/resources/config_sample.json` or `config_minimal.json` to `webelexis-base/cfglocal.json`. Edit the entries to match your system, but make sure to have a valid json-file. 
+If this works, copy `webelexis-base/src/main/resources/config_sample.json` to `webelexis-base/cfglocal.json`. Edit the entries to match your system, but make sure to have a valid json-file. 
 
 Then check if launching the whole system works:
 
