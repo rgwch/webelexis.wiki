@@ -35,7 +35,7 @@ This will first run build:client, then build and launch the server. You should t
 
 ### Authentication
 
-If you want authenticate users (though not mandatory at this time), you'll need your mongodb server running. If it is not already launched, try
+To authenticate users, you'll need your mongodb server running. If it is not already launched, try
 
      mongod --dbpath <your favorite database directory>
 
@@ -51,6 +51,7 @@ That's all. Notice that, other than with traditional databases, you had not to s
 
 The username and the password you provided will now be an authenticated user of the webelexis agenda.
 
+Find more on this topic in the document on [security and authentication](https://github.com/rgwch/webelexis/wiki/Authentication,-Authorization-and-Security)
     
 ### Folder layout
 
