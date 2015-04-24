@@ -26,7 +26,7 @@ note: tests can only run after `npm build-client`since tests work on release fil
 
 * To run Tests within a continuous integration suite, see [here](http://karma-runner.github.io/0.12/plus/jenkins.html) as an example for Jenkins (some others are also supported)
 * To recompile and test after every file change and save, use `npm run watch`. This watches the source directories and launches processing and testing as needed.
-* To run all client side tests once, use `npm start test-client`
+* To clean, build and run all client side tests once, use `npm run test-client`
 
 ### Server side
 
