@@ -4,7 +4,7 @@
   
 ### Install vert.x
 
-Download recent [vert.x](http://vertx.io) and untar in a suitable directory
+Download [vert.x 2.1.5](http://vertx.io) and untar in a suitable directory
 
 add the following lines to ~/.bashrc:
 
