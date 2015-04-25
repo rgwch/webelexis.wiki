@@ -18,6 +18,7 @@ Checkout webelexis and let npm fetch and install all you need:
 	  git clone https://github.com/rgwch/webelexis
 	  cd webelexis/webelexis-base
 	  npm install	# This might take quite a long time on first run
+          sudo npm install -g karma-cli
     
 Try it out with:
     
