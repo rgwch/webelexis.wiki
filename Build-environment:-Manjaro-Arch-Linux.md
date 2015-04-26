@@ -23,6 +23,9 @@ edit the file `$VERTX_HOME/conf/langs.properties and change the line
      sudo pacman -S git
      sudo pacman -S mongodb
      sudo pacman -S nodejs
+     npm install -g rimraf
+     npm install -g mkdirp
+
   
 Notes: 
 * if an installer complains about a missing "strip" program: install 'binutils' first: `sudo pacman -S binutils`
