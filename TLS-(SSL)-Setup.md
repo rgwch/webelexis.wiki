@@ -57,9 +57,9 @@ The authority will make some checks whether you are really who you claim to are,
 
 After successful checks, they will create your certificate and let you download it.
 
-#### 4. Import Signed certificate into your keystore
+#### 4. Import signed certificate into your keystore
 
-Most likely, you'll get two certificate: A root chain of the certificate authority and your signed certificate.
+Most likely, you'll get two files: A root chain of the certificate authority and your signed certificate.
 
     keytool -import -alias root -keystore keystore.jks -trustcacerts -file <filename of the root chain>
     keytool -import -alias webelexis-server -keystore keystore.jks -trustcacerts -file <filename of the site certificate>
