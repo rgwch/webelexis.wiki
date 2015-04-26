@@ -20,3 +20,5 @@ Here's how to create and use self signed certificates for Webelexis.
 
         "ssl": true, 
         "keystore-pwd": "topSecret" 
+
+* That's all. Now, your server is reachable only with https:// (but your browser will warn you about a so-evil self-signed certificate).
