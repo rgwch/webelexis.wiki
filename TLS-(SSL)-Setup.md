@@ -13,7 +13,7 @@ Here's how to create and use self signed certificates for Webelexis.
 
 * create a directory .jkeys in the home-directory of the user that will run webelexis.
 
-* from that directory, type the following command: `keytool -genkey -keyalg RSA -alias webelexis_server -keystore keystore.jks -storepass topSecret -validity 360 -keysize 2048` (of course, you should write your own password instead of "topSecret"). Keytool will then ask you some questions about you and your organization to embed in the certificate, and at the end ask for a password for the key. Here, you should just hit <Enter> to make the key password the same as the keystore password. 
+* from that directory, type the following command: `keytool -genkey -keyalg RSA -alias webelexis_server -keystore keystore.jks -storepass topSecret -validity 360 -keysize 2048` (of course, you should write your own password instead of "topSecret"). Keytool will then ask you some questions about you and your organization to embed in the certificate, and at the end ask for a password for the key. Here, you should just hit &lt;Enter&gt; to make the key password the same as the keystore password. 
 
 * In the cfglocal.json of your webelexis installation, enter the following lines in the section "bridge":
 
