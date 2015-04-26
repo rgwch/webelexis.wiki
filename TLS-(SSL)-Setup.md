@@ -27,7 +27,9 @@ Here's how to create and use self signed certificates for Webelexis.
 
 #### 1. Generate a key
 
-`keytool -keysize 2048 -genkey -alias webelexis_server -keyalg RSA -keystore keystore.jks`. *IMPORTANT*: Enter keytool's questions as follows: 
+     keytool -keysize 2048 -genkey -alias webelexis_server -keyalg RSA -keystore keystore.jks 
+
+*IMPORTANT*: Enter keytool's questions as follows: 
 
 * Common Name (CN), on german systems: "Wie lautet Ihr Vor- und Nachname?" Enter the full qualified name of the website, you want to protect. e.g. www.webelexis.ch (without https:// or http://). Do NOT enter your Name here, otherwise the certificate will be invalid.
 
@@ -42,4 +44,24 @@ Here's how to create and use self signed certificates for Webelexis.
 * Country (C), "Wie lautet der Ländercode?" This is a 2-letter ISO abbreviation for the domain holder's country. e.g. "CH".
 
 #### 2. Create a certfication request
-`
+
+     keytool -certreq -keyalg RSA -alias webelexis-server -file csr.csr -keystore keystore.jks
+
+This will generate a file "csr.csr" in the current directory.
+
+#### 3. Buy a SSL Certificate and send the csr to the certification authority
+
+The ways to do this vary greatly. Most commonly, you will enter your details in a web form, pay the price and may then upload your CSR. Sometimes you can directly enter the CSR in a web form. In this case, open the csr.csr file with a plain text editor, select all, copy, and paste it into the web form.
+
+The authority will make some checks whether you are really who you claim to are, and whether you can control the domain, you are requesting a certificate for. They will probably ask you to insert a file into the webroot or to make some specific DNS entries. So you have better your access details for the website and the domain registrar handy.
+
+After successful checks, they will create your certificate and let you download it.
+
+#### 4. Import Signed certificate into your keystore
+
+Most likely, you'll get two certificate: A root chain of the certificate authority and your signed certificate.
+
+    keytool -import -alias root -keystore keystore.jks -trustcacerts -file <filename of the root chain>
+    keytool -import -alias webelexis-server -keystore keystore.jks -trustcacerts -file <filename of the site certificate>
+
+Then, make sure the keystore is, where webelexis expects it and relaunch. Try "https://<sitename>:2015" and the connection should work with a lock-symbol and without warnings about invalid certificates.
