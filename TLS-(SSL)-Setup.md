@@ -17,7 +17,6 @@ Here's how to create and use self signed certificates for Webelexis.
 
 * In the cfglocal.json of your webelexis installation, enter the following lines in the section "bridge":
 
-      "ssl": true, // use tls/ssl/https. Strongly recommended
-      "keystore": "/some/where/ks.jks", // filepath of the keystore. Defaults to $HOME/.jkeys/keystore.jks
-      "keystore-pwd": "something" // password of the jks keystore and the server certificate/key
-  
+
+        "ssl": true, 
+        "keystore-pwd": "topSecret" 
