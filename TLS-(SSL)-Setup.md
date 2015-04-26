@@ -9,5 +9,15 @@ For testing purposes, or for a private server, you can use a self signed certifi
 
 Here's how to create and use self signed certificates for Webelexis.
 
-1 make sure you have a Java JDK (not only a JRE) installed. The JDK contains a program called "keytool", which we need.
-2  
+* make sure you have a Java JDK (not only a JRE) installed. The JDK contains a program called "keytool", which we need.
+
+* create a directory .jkeys in the home-directory of the user that will run webelexis.
+
+* from that directory, type the following command: `keytool -genkey -keyalg RSA -alias webelexis_server -keystore keystore.jks -storepass topSecret -validity 360 -keysize 2048` (of course, you should write your own password instead of "topSecret")
+
+* In the cfglocal.json of your webelexis installation, enter the following lines in the section "bridge":
+
+      "ssl": true, // use tls/ssl/https. Strongly recommended
+      "keystore": "/some/where/ks.jks", // filepath of the keystore. Defaults to $HOME/.jkeys/keystore.jks
+      "keystore-pwd": "something" // password of the jks keystore and the server certificate/key
+  
