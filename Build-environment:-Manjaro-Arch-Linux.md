@@ -35,3 +35,5 @@ Notes:
 
 [Eclipse](http://www.eclipse.org)
 [Brackets](http://www.brackets.io)
+
+Atom: `yaourt -S atom-editor`
