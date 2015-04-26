@@ -35,7 +35,7 @@ For testing purposes, or for a private server, you can use a self signed certifi
 
 * Organizational Unit (OU), "Wie lautet der Name Ihrer organisatorischen Einheit?" Here you are free to enter whatever you want. E.g. "Praxisname".
 
-* Organization (O), "Wie lautet der Name Ihrer Organisation?" Enter the Name of the person who is owner of the Domain to protect (as listet with the domain registrar). 
+* Organization (O), "Wie lautet der Name Ihrer Organisation?" Enter the Name of the person who is owner of the domain as named in (CN), as listet with the domain registrar. If domain and owner do not match, most CA's will refuse to sign the certificate. 
 
 * Location (L), "Wie lautet der Name Ihrer Stadt oder Gemeinde?" This must be the same plce as listet with the domain registrar as location of the domain's owner.
 
