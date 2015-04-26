@@ -64,4 +64,4 @@ Most likely, you'll get two files: A root chain of the certificate authority and
     keytool -import -alias root -keystore keystore.jks -trustcacerts -file <filename of the root chain>
     keytool -import -alias webelexis-server -keystore keystore.jks -trustcacerts -file <filename of the site certificate>
 
-Then, make sure the keystore is, where webelexis expects it and relaunch. Try "https://<sitename>:2015" and the connection should work with a lock-symbol and without warnings about invalid certificates.
+Then, make sure the keystore is, where webelexis expects it and relaunch. Try "https://&lt;sitename&gt;:2015" and the connection should work with a lock-symbol and without warnings about invalid certificates.
