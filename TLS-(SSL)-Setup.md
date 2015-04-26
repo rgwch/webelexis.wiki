@@ -25,17 +25,21 @@ Here's how to create and use self signed certificates for Webelexis.
 
 ### Install an "official" certificate:
 
-1 Generate a key: `keytool -keysize 2048 -genkey -alias webelexis_server -keyalg RSA -keystore keystore.jks`. *IMPORTANT*: Enter keytool's questions as follows: 
-    * Common Name (CN), on german systems: "Wie lautet Ihr Vor- und Nachname?" Enter the full qualified name of the website, you want to protect. e.g. www.webelexis.ch (without https:// or http://). Do NOT enter your Name here, otherwise the certificate will be invalid.
+#### 1. Generate a key
 
-    * Organizational Unit (OU), "Wie lautet der Name Ihrer organisatorischen Einheit?" Here you are free to enter whatever you want. E.g. "Praxisname".
+`keytool -keysize 2048 -genkey -alias webelexis_server -keyalg RSA -keystore keystore.jks`. *IMPORTANT*: Enter keytool's questions as follows: 
 
-    * Organization (O), "Wie lautet der Name Ihrer Organisation?" Enter the Name of the person who is owner of the Domain to protect (as listet with the domain registrar). 
+* Common Name (CN), on german systems: "Wie lautet Ihr Vor- und Nachname?" Enter the full qualified name of the website, you want to protect. e.g. www.webelexis.ch (without https:// or http://). Do NOT enter your Name here, otherwise the certificate will be invalid.
 
-    * Location (L), "Wie lautet der Name Ihrer Stadt oder Gemeinde?" This must be the same plce as listet with the domain registrar as location of the domain's owner.
+* Organizational Unit (OU), "Wie lautet der Name Ihrer organisatorischen Einheit?" Here you are free to enter whatever you want. E.g. "Praxisname".
 
-    * State (ST), "Wie lautet der Name Ihres Bundeslandes?" Enter the name of the "Kanton"/"Bundesland", where the domain's owner is situated. Do NOT enter an abbreviation, e.g. not "ZH" but "Zürich".
+* Organization (O), "Wie lautet der Name Ihrer Organisation?" Enter the Name of the person who is owner of the Domain to protect (as listet with the domain registrar). 
 
-    * Country (C), "Wie lautet der Ländercode?" This is a 2-letter ISO abbreviation for the domain holder's country. e.g. "CH".
+* Location (L), "Wie lautet der Name Ihrer Stadt oder Gemeinde?" This must be the same plce as listet with the domain registrar as location of the domain's owner.
 
-2 Create a certfication request: `
+* State (ST), "Wie lautet der Name Ihres Bundeslandes?" Enter the name of the "Kanton"/"Bundesland", where the domain's owner is situated. Do NOT enter an abbreviation, e.g. not "ZH" but "Zürich".
+
+* Country (C), "Wie lautet der Ländercode?" This is a 2-letter ISO abbreviation for the domain holder's country. e.g. "CH".
+
+#### 2. Create a certfication request
+`
