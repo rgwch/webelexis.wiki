@@ -15,11 +15,13 @@ On other systems, refer to the documentation of node.js on how to install the re
 
 Checkout webelexis and let npm fetch and install all you need:
 	  
-	  git clone https://github.com/rgwch/webelexis
-	  cd webelexis/webelexis-base
-	  npm install	# This might take quite a long time on first run
-          sudo npm install -g karma-cli
-    
+     git clone https://github.com/rgwch/webelexis
+     cd webelexis/webelexis-base
+     npm install	# This might take quite a long time on first run
+     sudo npm install -g karma-cli
+     sudo npm install -g rimraf
+     sudo npm install -g mkdirp
+
 Try it out with:
     
 	npm run build-client
