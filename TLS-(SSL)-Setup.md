@@ -7,4 +7,7 @@ So, to implement TLS, you first need such a Website Certificate, which is signed
 
 For testing purposes, or for a private server, you can use a self signed certificate. This won't cost you anything, but a visitor will get a warning of the browser, claiming a bad or invalid certificate.
 
+Here's how to create and use self signed certificates for Webelexis.
 
+1 make sure you have a Java JDK (not only a JRE) installed. The JDK contains a program called "keytool", which we need.
+2  
