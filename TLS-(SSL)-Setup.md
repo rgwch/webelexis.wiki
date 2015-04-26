@@ -11,14 +11,31 @@ Here's how to create and use self signed certificates for Webelexis.
 
 * make sure you have a Java JDK (not only a JRE) installed. The JDK contains a program called "keytool", which we need.
 
-* create a directory .jkeys in the home-directory of the user that will run webelexis.
+1 create a directory .jkeys in the home-directory of the user that will run webelexis.
 
-* from that directory, type the following command: `keytool -genkey -keyalg RSA -alias webelexis_server -keystore keystore.jks -storepass topSecret -validity 360 -keysize 2048` (of course, you should write your own password instead of "topSecret"). Keytool will then ask you some questions about you and your organization to embed in the certificate, and at the end ask for a password for the key. Here, you should just hit &lt;Enter&gt; to make the key password the same as the keystore password. 
+2 from that directory, type the following command: `keytool -genkey -keyalg RSA -alias webelexis_server -keystore keystore.jks -storepass topSecret -validity 360 -keysize 2048` (of course, you should write your own password instead of "topSecret"). Keytool will then ask you some questions about you and your organization to embed in the certificate, and at the end ask for a password for the key. Here, you should just hit &lt;Enter&gt; to make the key password the same as the keystore password. 
 
-* In the cfglocal.json of your webelexis installation, enter the following lines in the section "bridge":
+3 In the cfglocal.json of your webelexis installation, enter the following lines in the section "bridge":
 
 
         "ssl": true, 
         "keystore-pwd": "topSecret" 
 
-* That's all. Now, your server is reachable only with https:// (but your browser will warn you about a so-evil self-signed certificate).
+4 That's all. Now, your server is reachable only with https:// (but your browser will warn you about a so-evil self-signed certificate).
+
+### Install an "official" certificate:
+
+1 Generate a key: `keytool -keysize 2048 -genkey -alias webelexis_server -keyalg RSA -keystore keystore.jks`. *IMPORTANT*: Enter keytool's questions as follows: 
+    * Common Name (CN), on german systems: "Wie lautet Ihr Vor- und Nachname?" Enter the full qualified name of the website, you want to protect. e.g. www.webelexis.ch (without https:// or http://). Do NOT enter your Name here, otherwise the certificate will be invalid.
+
+    * Organizational Unit (OU), "Wie lautet der Name Ihrer organisatorischen Einheit?" Here you are free to enter whatever you want. E.g. "Praxisname".
+
+    * Organization (O), "Wie lautet der Name Ihrer Organisation?" Enter the Name of the person who is owner of the Domain to protect (as listet with the domain registrar). 
+
+    * Location (L), "Wie lautet der Name Ihrer Stadt oder Gemeinde?" This must be the same plce as listet with the domain registrar as location of the domain's owner.
+
+    * State (ST), "Wie lautet der Name Ihres Bundeslandes?" Enter the name of the "Kanton"/"Bundesland", where the domain's owner is situated. Do NOT enter an abbreviation, e.g. not "ZH" but "Zürich".
+
+    * Country (C), "Wie lautet der Ländercode?" This is a 2-letter ISO abbreviation for the domain holder's country. e.g. "CH".
+
+2 Create a certfication request: `
