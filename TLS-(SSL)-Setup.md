@@ -29,15 +29,15 @@ For testing purposes, or for a private server, you can use a self signed certifi
 
      keytool -keysize 2048 -genkey -alias webelexis_server -keyalg RSA -keystore keystore.jks 
 
-*IMPORTANT*: Enter keytool's questions as follows: 
+*IMPORTANT*: Answer keytool's questions as follows: 
 
 * Common Name (CN), on german systems: "Wie lautet Ihr Vor- und Nachname?" Enter the full qualified name of the website, you want to protect. e.g. www.webelexis.ch (without https:// or http://). Do NOT enter your Name here, otherwise the certificate will be invalid.
 
-* Organizational Unit (OU), "Wie lautet der Name Ihrer organisatorischen Einheit?" Here you are free to enter whatever you want. E.g. "Praxisname".
+* Organizational Unit (OU), "Wie lautet der Name Ihrer organisatorischen Einheit?" Here you are free to enter whatever you want. E.g. name of the practice.
 
 * Organization (O), "Wie lautet der Name Ihrer Organisation?" Enter the Name of the person who is owner of the domain as named in (CN), as listet with the domain registrar. If domain and owner do not match, most CA's will refuse to sign the certificate. 
 
-* Location (L), "Wie lautet der Name Ihrer Stadt oder Gemeinde?" This must be the same plce as listet with the domain registrar as location of the domain's owner.
+* Location (L), "Wie lautet der Name Ihrer Stadt oder Gemeinde?" This must be the same place as listet with the domain registrar as location of the domain's owner.
 
 * State (ST), "Wie lautet der Name Ihres Bundeslandes?" Enter the name of the "Kanton"/"Bundesland", where the domain's owner is situated. Do NOT enter an abbreviation, e.g. not "ZH" but "Zürich".
 
