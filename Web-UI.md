@@ -59,4 +59,10 @@ To rebuild the whole project, use npm:
 
 will rebuild and test the whole project and then create a vert.x-module and a fat-jar with included vert.x
 
+To create the optimized und 'uglified' release version, try
+
+     ./build
+
+in the project root.
+
 Look [[here|Build]] for notes on installing the build tools.
