@@ -38,7 +38,8 @@ This will first run build:client, then build and launch the server. You should t
 
 ### Authentication
 
-To authenticate users, you'll need your mongodb server running. If it is not already launched, try
+To [[authenticate users|Authentication, Authorization and Security
+], you'll need your mongodb server running. If it is not already launched, try
 
      mongod --dbpath <your favorite database directory>
 
