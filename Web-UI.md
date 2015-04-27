@@ -34,18 +34,14 @@ Some people really like writing HTML. I don't. There are too many < and > and / 
 There is a better (in my opinion) solution: [Jade](http://jade-lang.com). Jade is a terse, concise language and a compiler to produce plain HTML from easy readable templates. 
 
 ## Collecting all the stuff
-As you might guess, there are a lot of libraries needed to do all the things I mentioned above. Of course, one can find and install them manually. But again, there's help to do the boring work. I decided to use [bower](http://bower.io). With this tool, all you have to do to find and install all the things above is: 
+As you might guess, there are a lot of libraries needed to do all the things I mentioned above. Of course, one can find and install them manually. But you don't need to do this now, you can just 
 
-    bower install requirejs
-    bower install bootstrap
-    bower install knockout
-    bower install vertxbus
+     git clone http://github.com/rgwch/webelexis
 
-Okay, you don't need to do this now, you can just 
-
-    git clone http://github.com/rgwch/webelexis, there's all included.
+there's all included.
 
 ## Building a website
+
 It is possible to assemble all the sources manually into a working website. But with some tools, things get easier. I don't like the large build tools, and so I chose [npm](https://www.npmjs.com).
 For the development of the server side code, I use [eclipse](http://www.eclipse.org), for the client [atom](http://atom.io). Atom, while being a quit new development, is surprisingly powerful, and additional functionality ist always just a "package" away. The packages I use are:
 
