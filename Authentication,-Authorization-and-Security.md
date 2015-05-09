@@ -85,7 +85,7 @@ Example:
             }
          ], 
          "outOK": [   // allowed outbound messages: status messages from the server
-                {
-                  "address_re": "ch\\.webelexis\\.feedback\\.[a-f0-9-]+"
-                }
-              ],
+             {
+                "address_re": "ch\\.webelexis\\.feedback\\.[a-f0-9-]+"
+             }
+         ],
