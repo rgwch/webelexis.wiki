@@ -25,6 +25,8 @@ For testing purposes, or for a private server, you can use a self signed certifi
 
 ### Install an "official" certificate:
 
+It is recommended to do this only after you tested your TLS Setup successfully with a self-signed certificate.
+
 #### 1. Generate a key
 
      keytool -keysize 2048 -genkey -alias webelexis_server -keyalg RSA -keystore keystore.jks 
