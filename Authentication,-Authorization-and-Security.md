@@ -81,8 +81,11 @@ Example:
                 "address": "ch.webelexis.privateagenda"
             },
             {
-                "address_re": "ch.webelexis.patient.\\w+"
+                "address_re": "ch\\.webelexis\\.patient\\.\\w+"
             }
          ], 
-         "outOK": [   // allowed outbound messages: none
+         "outOK": [   // allowed outbound messages: status messages from the server
+                {
+                  "address_re": "ch\\.webelexis\\.feedback\\.[a-f0-9-]+"
+                }
               ],
