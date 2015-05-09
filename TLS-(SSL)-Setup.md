@@ -23,6 +23,9 @@ For testing purposes, or for a private server, you can use a self signed certifi
 
 * That's all. Now, your server is reachable only with https:// (but your browser will warn you about a so-evil self-signed certificate).
 
+* Note: In spite of the browser's warning, al self-signed certificate is not less secure, than an official one. The key strength is exactly the same and depends only on the parameters you gave to keytool and the quality of the random number generator of your computer. The difference is, that someone else could issue a self-signed certificate claiming to be YOU, and so fool users to trust them, while they think they trust you.
+There's a remedy against this, if you know your users personally: Give the users the key-fingerprint of your self-signed certificate. They can check if the server's certificate has the same fingerprint (the browser will show them in "details"), and if so, trust this certificate manually. Then, the browser will stop to warn, as long as the certificate remains the same.
+
 ### Install an "official" certificate:
 
 It is recommended to do this only after you tested your TLS Setup successfully with a self-signed certificate.
