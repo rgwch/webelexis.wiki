@@ -34,9 +34,11 @@ So I decided to learn JavaScript. And making this step, I learned, that it is mu
 
 Fortunately there is help. You don't have to code everything by yourself. There are great JavaScript Libraries around.
 
-#### General toolbox: [jQuery](http://jquery.com)
+#### General toolboxes: [jQuery](http://jquery.com) and [underscore](http://underscorejs.org) 
 
 Many programs written in JavaScript make use of jQuery. So many things get easier with this lib. Of course, you can do the same things somehow without jQuery. But, since jQuery exists, why should I try to find out how?
+
+Underscore, on the other hand, brings a lot of features from functional languages to JavaScript. Most notably great functions for manipulation of collections. If you're missing some of the features you love in Scala or Haskell, give underscore a try.
 
 #### UI design: [Twitter Bootstrap](http://getbootstrap.com)
 
