@@ -89,3 +89,15 @@ Example:
                 "address_re": "ch\\.webelexis\\.feedback\\.[a-f0-9-]+"
              }
          ],
+
+#### Access restrictions
+
+Every piece of Software can introduce errors and security risks. Therefore, it is crucial to protect any access from the internet to your database as good as possible.
+
+I recommend the following measures:
+
+* Do not run the vertx server on the same machine as the elexis database server. Instead, use a Computer or a Virtual Machine with as few software as possible (I use manjaro net edition).
+* Keep that machine away from your normal network traffic. Allow connection only to the database server.
+* create a user for webelexis and don't give that user sudo rights. 
+* create a webelexis user on your database server, and restrict the rights for this user to the absolutely necessary minimum. Example: If you want only allow patients to create their appointments only, the following rights are sufficient: `GRANT SELECT,INSERT,UPDATE ON elexis.AGNTERMINE to <webelexis-user>@'<webelexis-machine> identified by 'webelexis-password'`. For other functions, set rights accordingly. DELETE and DROP is never necessery. UPDATE only, if you need write access to a table. Make sure to give access only to the tables needed to enable the desired function. 
+ 
