@@ -30,8 +30,8 @@ open the file `$VERTX_HOME/conf/langs.properties`and change the line
      
      sudo apt-get install mongodb
      sudo apt-get install git
-     sudo apt-get install software-properties-common
-     sudo apt-get install python-software-properties
+     sudo apt-get install software-properties-common  # not in all ubuntu derivatives necessary
+     sudo apt-get install python-software-properties  # not in all ubuntu derivatives necessary
      sudo apt-add-repository ppa:chris-lea/node.js
      sudo apt-get update
      sudo apt-get install nodejs
