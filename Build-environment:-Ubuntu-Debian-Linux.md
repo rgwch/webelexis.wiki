@@ -2,6 +2,8 @@
 
      sudo apt-get install openjdk-7-jdk
 
+     or download jdk8 from [Oracle](http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html)
+
 ### Install vert.x
 
 Download [vert.x](http://vertx.io/downloads.html) and unzip it into any suitable directory. 
