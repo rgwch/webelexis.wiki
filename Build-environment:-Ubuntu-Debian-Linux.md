@@ -2,7 +2,13 @@
 
      sudo apt-get install openjdk-7-jdk
 
-or download jdk8 from [Oracle](http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html)
+JDK8 is not part of Ubuntu. If you want it, you'll need to add it manually.
+
+     sudo add-apt-repository ppa:webupd8team/java
+     sudo apt-get update
+     sudo install oracle-java8-installer
+
+or download jdk8 from [Oracle](http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html) and install [manually](http://wiki.ubuntuusers.de/Java/Installation/Oracle_Java/Java_8)
 
 ### Install vert.x
 
