@@ -18,9 +18,7 @@ Checkout webelexis and let npm fetch and install all you need:
      git clone https://github.com/rgwch/webelexis
      cd webelexis/webelexis-base
      npm install	# This might take quite a long time on first run
-     sudo npm install -g karma-cli
-     sudo npm install -g rimraf
-     sudo npm install -g mkdirp
+     sudo npm install -g karma-cli rimraf mkdirp jade requirejs
 
 Try it out with:
     
