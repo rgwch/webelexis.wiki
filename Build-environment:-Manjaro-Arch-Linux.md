@@ -22,7 +22,7 @@ edit the file `$VERTX_HOME/conf/langs.properties and change the line
 
      sudo pacman -S git
      sudo pacman -S mongodb
-     sudo pacman -S nodejs
+     sudo pacman -S npm
      npm install -g rimraf
      npm install -g mkdirp
 
