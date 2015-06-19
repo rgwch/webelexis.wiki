@@ -40,9 +40,9 @@ Many programs written in JavaScript make use of jQuery. So many things get easie
 
 Underscore, on the other hand, brings a lot of features from functional languages to JavaScript. Most notably great functions for manipulation of collections. If you're missing some of the features you love in Scala or Haskell, give underscore a try.
 
-#### UI design: [Twitter Bootstrap](http://getbootstrap.com)
+#### UI design: [Bootstrap](http://getbootstrap.com)
 
-Having said, that we want to support as many platforms as possible, we have to consider everything from phone to big screen. Well, it's quite tedious to create user interfaces for all possible sizes. Unless you use Twitter bootstrap for this task. 
+Having said, that we want to support as many platforms as possible, we have to consider everything from phone to big screen. Well, it's quite tedious to create user interfaces for all possible sizes. Unless you use Bootstrap for this task. 
 
 #### Single Page Application support
 
