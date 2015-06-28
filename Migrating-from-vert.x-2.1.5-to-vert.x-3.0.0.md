@@ -2,12 +2,12 @@ Since the API changed quite a bit, the migration is not trivial.
 
 Let's begin with the simple stuff:
 
-* __org.vertx.java.core.*__  is now __io.vertx.core.*__
-* JsonObject's __putXXX(field)__ methods are now __put(field)__
-* JsonObject's __getObject(field)__ is now __getJsonObject(field)__
-* Jsonbject's __getArray(field)__ is now __getJsonArray(field)__
+* `org.vertx.java.core.*`  is now `io.vertx.core.*`
+* JsonObject's `putXXX(field)` methods are now `put(field)`
+* JsonObject's `getObject(field)` is now `getJsonObject(field)`
+* Jsonbject's `getArray(field)` is now `getJsonArray(field)`
 
 Then, go to less trivial stuff:
 
-* __EventBus#registerHandler(address,handler)__ is now __EventBus#consumer(address,handler)__
-* __EventBus#send(String address,JsonObject message, Handler<Message<JsonObject>>)__ is now __EventBus#send(String address, JsonObject message, AsyncResultHandler<Message<JsonObject>>)__ or, easier to read and to write: __send(address,message, result -> {})__
+* `EventBus#registerHandler(address,handler)` is now `EventBus#consumer(address,handler)`
+* `EventBus#send(String address,JsonObject message, Handler<Message<JsonObject>>)` is now `EventBus#send(String address, JsonObject message, AsyncResultHandler<Message<JsonObject>>)` or, easier to read and to write: `send(address,message, result -> {})`
