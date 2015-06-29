@@ -17,10 +17,10 @@ Here is my setup in 2.1.7:
 
     final JsonObject bridgeCfg = rootConfig.getObject("bridge");
       HttpServer http = vertx.createHttpServer().setCompressionSupported(true);
-        if (bridgeCfg.getBoolean("ssl", true)) {
-	    String keystorePath = bridgeCfg.getString("keystore", System.getProperty("user.home")
-						+ "/.jkeys/keystore.jks");
-	    http.setSSL(true).setKeyStorePath(keystorePath).setKeyStorePassword(
+      if (bridgeCfg.getBoolean("ssl", true)) {
+        String keystorePath = bridgeCfg.getString("keystore", System.getProperty("user.home")
+						+ "/.jkeys/keystore.jks");    
+        http.setSSL(true).setKeyStorePath(keystorePath).setKeyStorePassword(
 						bridgeCfg.getString("keystore-pwd"));
         }
       http.requestHandler(new HTTPHandler(bridgeCfg, eb));
