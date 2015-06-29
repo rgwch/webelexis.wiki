@@ -6,13 +6,12 @@ Let's begin with the simple stuff:
 * JsonObject's `putXXX(field)` methods are now `put(field)`
 * JsonObject's `getObject(field)` is now `getJsonObject(field)`
 * Jsonbject's `getArray(field)` is now `getJsonArray(field)`
-
-Then, go to less trivial stuff:
-
 * `EventBus#registerHandler(address,handler)` is now `EventBus#consumer(address,handler)`
+
+More difficult to change:
 * `EventBus#send(String address,JsonObject message, Handler<Message<JsonObject>>)` is now `EventBus#send(String address, JsonObject message, AsyncResultHandler<Message<JsonObject>>)` or, easier to read and to write: `send(address,message, result -> {})`
 
-Most difficult (in my opinion): The changes the EventBus bridge. It's not quite documented, and it changed a lot.
+Most difficult (in my opinion): The changes to the HTTPServer and the EventBus bridge. It's not quite documented, and it changed a lot.
 
 Here is my setup in 2.1.7:
 
