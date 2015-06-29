@@ -1,5 +1,7 @@
 Since the API changed quite a bit, the migration is not trivial.
 
+---
+
 Let's begin with the simple stuff:
 
 * `org.vertx.java.core.*`  is now `io.vertx.core.*`
@@ -8,7 +10,10 @@ Let's begin with the simple stuff:
 * Jsonbject's `getArray(field)` is now `getJsonArray(field)`
 * `EventBus#registerHandler(address,handler)` is now `EventBus#consumer(address,handler)`
 
+---
+
 More difficult to change:
+
 * `EventBus#send(String address,JsonObject message, Handler<Message<JsonObject>>)` is now `EventBus#send(String address, JsonObject message, AsyncResultHandler<Message<JsonObject>>)` or, easier to read and to write: `send(address,message, result -> {})`
 
 Most difficult (in my opinion): The changes to the HTTPServer and the EventBus bridge. It's not quite documented, and it changed a lot.
@@ -54,3 +59,21 @@ This is the same in 3.0.0:
       rootHandler.handle(routingContext.request());
     });
     http.requestHandler(router::accept).listen(bridgeCfg.getInteger("port"));
+
+---
+
+Sad things:
+
+* Modules (Yes, the elements that made vert.x so special...) are gone. Away. Disappeared. If your program relied on modules, you have to reimplement all functionality again differently. Period.
+
+* Database access has changed a lot. Sql and mongo connectors are now part of the vert.x codebase (since modules are gone, see above)
+
+I tried to get around these two issues that way:
+
+* Pull the modules apart and integrate their Verticles in the main program
+
+* make two simple Verticles for mimicking the old mysql-postgresql and mongo modules: Just translate the very same EventBus calls into the new connector access. This way, loose coupling and easy mocking of the database layers remain possible.
+
+----
+
+Probably I didn't get everything right, but this way, at least it works :)
