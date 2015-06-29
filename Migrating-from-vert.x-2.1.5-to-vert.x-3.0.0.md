@@ -70,7 +70,7 @@ Sad things:
 
 I tried to get around these two issues that way:
 
-* Pull the modules apart and integrate their Verticles in the main program
+* Tear the modules apart and integrate their Verticles in the main program
 
 * make two simple Verticles for mimicking the old mysql-postgresql and mongo modules: Just translate the very same EventBus calls into the new connector access. This way, loose coupling and easy mocking of the database layers remain possible.
 
