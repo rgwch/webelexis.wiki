@@ -13,7 +13,7 @@ More difficult to change:
 
 Most difficult (in my opinion): The changes to the HTTPServer and the EventBus bridge. It's not quite documented, and it changed a lot.
 
-Here is my setup in 2.1.7:
+Here is my setup in 2.1.5:
 
     final JsonObject bridgeCfg = rootConfig.getObject("bridge");
     HttpServer http = vertx.createHttpServer().setCompressionSupported(true);
