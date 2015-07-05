@@ -2,34 +2,34 @@
 
 Note: With the migration to vert.x 3.0, the build process simplified quite a bit. If you used Webelexis-base 0.x with vert.x 2.1.x, please check this documentation.
 
-## Prerequisites
+### Prerequisites
 
 Check the Build Environment for [Mac](https://github.com/rgwch/webelexis/wiki/Build-environment:-MacOS-X-10.10), [Manjaro Linux](https://github.com/rgwch/webelexis/wiki/Build-environment:-Manjaro-Arch-Linux), or [Ubuntu/Debian](https://github.com/rgwch/webelexis/wiki/Build-environment:-Ubuntu-Debian-Linux) to install the tools needed.
 
 On other systems, refer to the documentation of node.js on how to install the respective tool chain
 
-## Install Editor or IDE as needed
+### Install Editor or IDE as needed
 
 Idea: [https://www.jetbrains.com/idea/](https://www.jetbrains.com/idea/)
 
-[Eclipse (JEE recommended)](https://www.eclipse.org/downloads/download.php?file=/technology/epp/downloads/release/luna/SR2/eclipse-jee-luna-SR2-macosx-cocoa-x86_64.tar.gz)
+Eclipse: [http://www.eclipse.org](https://www.eclipse.org/downloads/download.php?file=/technology/epp/downloads/release/luna/SR2/eclipse-jee-luna-SR2-macosx-cocoa-x86_64.tar.gz)
 
 Atom: [http://atom.io](http://atom.io) 
 
 Brackets: [http://brackets.io](http://brackets.io) (There is also a Jade plugin available)
 
-## install build tools
+### install build tools
  
     npm install -g mimosa
 
 
-Checkout webelexis and let maven fetch and install all you need:
+### Checkout webelexis and let maven fetch and install all you need:
 
      git clone https://github.com/rgwch/webelexis
      cd webelexis/webelexis-server
      mvn package  # This will take a long time on first run  
 
-Try it out with:
+### Try it out with:
     
      cd target
      java -jar webelexis-server-x.y.z.jar
@@ -38,6 +38,8 @@ Webelexis will write a file named cfglocal.json and exit. Open it with a text ed
 your system. Then launch webelexis again: `java -jar webelexis-server-x.y.z.jar`
 
 If this works, you should be able to see webelexis if you navigate your browser to `localhost:2015`.
+
+## Next steps
 
 To [[authenticate users|Authentication, Authorization and Security]], you'll need your mongodb server running. If it is not already launched, try
 
