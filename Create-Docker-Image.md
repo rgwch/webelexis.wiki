@@ -1,6 +1,14 @@
 ## How to create a [Docker](http://www.docker.io) Image with Webelexis.
 
 * Install Docker
+* Either run a prebuilt image or create a new one.
+
+### prebuilt image
+
+    docker run -t -i rgwch/webelexis-docker:1.0.0 sh
+
+### DIY
+
 * Create an empty directory.
 * In this directory, create a file called *DOCKERFILE* (uppercase required).
 
@@ -38,6 +46,8 @@ Open a terminal in that directory and enter:
 (For 'repository/name:tag' enter something more convenient, e.g. 'rgwch/webelexis-docker:1.0.0') Don't forget the dot at the end of the line. The command will take quite al long time to finish. After that you'll have a docker image, based on the java machine from [1Science](http://www.1science.com) which in turn is based on [Alpine Linux](https://www.alpinelinux.org) with a Webelexis environment installed. 
 
 To run a Container from this image, type `docker run -t -i -p 2015:2015 repository/name:tag sh`
+
+### In the running container
 
 You can edit /home/webelexis/webelexis/webelexis-server/cfglocal.json to match your system. After that, go to webelexis-server/target and enter `java -jar webelexis-server-1.0.0.jar ../cfglocal.json`.
 This will run your webelexis server. But how can you reach it?
