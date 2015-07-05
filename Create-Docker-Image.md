@@ -35,7 +35,7 @@ Open a terminal in that directory and enter:
 
     docker build -t repository/name:tag .
 
-(For 'repository/name:tag' enter something more convenient, e.g. 'rgwch/webelexis-docker:1.0.0') Don't forget the dot at the end of the line. The command will take quite al long time to finish. After that you'll have a docker image, based on [Alpine Linux](https://www.alpinelinux.org) with a Webelexis environment installed. 
+(For 'repository/name:tag' enter something more convenient, e.g. 'rgwch/webelexis-docker:1.0.0') Don't forget the dot at the end of the line. The command will take quite al long time to finish. After that you'll have a docker image, based on the java machine from [1Science](http://www.1science.com) which in turn is based on [Alpine Linux](https://www.alpinelinux.org) with a Webelexis environment installed. 
 
 To run a Container from this image, type `docker run -t -i -p 2015:2015 repository/name:tag sh`
 
