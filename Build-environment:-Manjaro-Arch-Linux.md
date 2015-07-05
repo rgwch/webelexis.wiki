@@ -7,6 +7,7 @@
      sudo pacman -S git
      sudo pacman -S mongodb
      sudo pacman -S npm
+     sudo pacman -S maven
   
 Notes: 
 * if an installer complains about a missing "strip" program: install 'binutils' first: `sudo pacman -S binutils`
