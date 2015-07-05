@@ -8,9 +8,20 @@ Check the Build Environment for [Mac](https://github.com/rgwch/webelexis/wiki/Bu
 
 On other systems, refer to the documentation of node.js on how to install the respective tool chain
 
+## Install Editor or IDE as needed
+
+Idea: [https://www.jetbrains.com/idea/](https://www.jetbrains.com/idea/)
+
+[Eclipse (JEE recommended)](https://www.eclipse.org/downloads/download.php?file=/technology/epp/downloads/release/luna/SR2/eclipse-jee-luna-SR2-macosx-cocoa-x86_64.tar.gz)
+
+Atom: [http://atom.io](http://atom.io) 
+
+Brackets: [http://brackets.io](http://brackets.io) (There is also a Jade plugin available)
+
 ## install build tools
  
     npm install -g mimosa
+
 
 Checkout webelexis and let maven fetch and install all you need:
 
