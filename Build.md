@@ -34,10 +34,7 @@ Brackets: [http://brackets.io](http://brackets.io) (There is also a Jade plugin 
      cd target
      java -jar webelexis-server-x.y.z.jar
 
-Webelexis will write a file named cfglocal.json and exit. Open it with a text editor and edit entries to match
-your system. Then launch webelexis again: `java -jar webelexis-server-x.y.z.jar`
-
-If this works, you should be able to see webelexis if you navigate your browser to `localhost:2015`.
+Read more on this topic [here](https://github.com/rgwch/webelexis/blob/master/webelexis-server/readme.md)
 
 ## Next steps
 
