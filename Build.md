@@ -1,43 +1,32 @@
-# Webelexis-base
+# Webelexis
 
-## build process
+Note: With the migration to vert.x 3.0, the build process simplified quite a bit. If you used Webelexis-base 0.x with vert.x 2.1.x, please check this documentation.
 
-After trying quite a few build tools, I finally returned to a radically simplified method: npm.
-The reasons are about the same as stated [here](http://blog.keithcirkel.co.uk/why-we-should-stop-using-grunt/). Npm, while being primarily a package manager for Node.js, essentially acts here as a tool to download the toolchain and as a starter for command line tools. More on this topic [here](http://blog.keithcirkel.co.uk/how-to-use-npm-as-a-build-tool/). A [package.json](http://browsenpm.org/package.json) is all, npm needs to run.
-
-### Prerequisites
+## Prerequisites
 
 Check the Build Environment for [Mac](https://github.com/rgwch/webelexis/wiki/Build-environment:-MacOS-X-10.10), [Manjaro Linux](https://github.com/rgwch/webelexis/wiki/Build-environment:-Manjaro-Arch-Linux), or [Ubuntu/Debian](https://github.com/rgwch/webelexis/wiki/Build-environment:-Ubuntu-Debian-Linux) to install the tools needed.
 
 On other systems, refer to the documentation of node.js on how to install the respective tool chain
 
-### Create and launch!
+## install build tools
+ 
+    npm install -g mimosa
 
-Checkout webelexis and let npm fetch and install all you need:
-
-     npm install -g rimraf
-     npm install -g mkdirp
+Checkout webelexis and let maven fetch and install all you need:
 
      git clone https://github.com/rgwch/webelexis
-     cd webelexis/webelexis-base
-     npm install	# This might take quite a long time on first run
-     sudo npm install -g karma-cli rimraf mkdirp jade requirejs
+     cd webelexis/webelexis-server
+     mvn package  # This will take a long time on first run  
 
 Try it out with:
     
-	npm run build-client
+     cd target
+     java -jar webelexis-server-x.y.z.jar
 
-And point your favorite browser to dist/web/index.html. Of course, not much will happen here. But if everything was okay, you should see the main-menu structure of webelexis.
+Webelexis will write a file named cfglocal.json and exit. Open it with a text editor and edit entries to match
+your system. Then launch webelexis again: `java -jar webelexis-server-x.y.z.jar`
 
-If this works, copy `webelexis-base/src/main/resources/config_sample.json` to `webelexis-base/cfglocal.json`. Edit the entries to match your system, but make sure to have a valid json-file. 
-
-Then check if launching the whole system works:
-
-     npm start
-     
-This will first run build:client, then build and launch the server. You should then be able to point your browser to `localhost:2015`and see the life version of webelexis.
-
-### Authentication
+If this works, you should be able to see webelexis if you navigate your browser to `localhost:2015`.
 
 To [[authenticate users|Authentication, Authorization and Security]], you'll need your mongodb server running. If it is not already launched, try
 
@@ -71,16 +60,3 @@ Find more on this topic in the document on [security and authentication](https:/
 - dist/**
     * dist/web - The contents of the resulting website
     
-    
-### Build tasks
-
-* npm run  - overview over defined tasks
-* npm run env  - overview over the build environment
-* npm run clean - remove the "dist" folder and all subdirs
-* npm run build-client - create the clients side of the webelexis project and copy all to the "dist/web" folder
-* npm run verticle - copy and run the server side application
-* npm start - rebuild all and start the server ($VERTX_HOME must be set correctly)
-* npm run build-module - create and install ch.webelexis~base-module~x.y.z as a vert.x module in the system ($VERTX_HOME and $VERTX_MODS must be set correctly)
-* npm run build-jar - create a self-contained jar (needs no vertx installation to run)
-* npm run build-zip - create a fat jar as before, and create a zipped module (can be run with `vertx runzip <name>`)
-* npm run watch - rebuild all and then watch source directories. If any file changes, recompile it and run the test suite.
