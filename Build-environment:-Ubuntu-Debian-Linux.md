@@ -12,6 +12,7 @@ or download jdk8 from [Oracle](http://www.oracle.com/technetwork/java/javase/dow
      
      sudo apt-get install mongodb
      sudo apt-get install git
+     sudo apt-get install maven
      sudo apt-get install software-properties-common  # not in all ubuntu derivatives necessary
      sudo apt-get install python-software-properties  # not in all ubuntu derivatives necessary
      sudo apt-add-repository ppa:chris-lea/node.js
