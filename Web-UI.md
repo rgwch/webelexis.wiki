@@ -34,35 +34,6 @@ Some people really like writing HTML. I don't. There are too many < and > and / 
 There is a better (in my opinion) solution: [Jade](http://jade-lang.com). Jade is a terse, concise language and a compiler to produce plain HTML from easy readable templates. 
 
 ## Collecting all the stuff
-As you might guess, there are a lot of libraries needed to do all the things I mentioned above. Of course, one can find and install them manually. But you don't need to do this now, you can just 
-
-     git clone http://github.com/rgwch/webelexis
-
-there's all included.
-
-## Building a website
-
-It is possible to assemble all the sources manually into a working website. But with some tools, things get easier. I don't like the large build tools, and so I chose [npm](https://www.npmjs.com).
-For the development of the server side code, I use [eclipse](http://www.eclipse.org), for the client [atom](http://atom.io). Atom, while being a quit new development, is surprisingly powerful, and additional functionality ist always just a "package" away. The packages I use are:
-
-* [language-jade](https://atom.io/packages/language-jade) for Jade-Syntax.
-* [linter](https://atom.io/packages/linter) to check syntax while typing
-* [save-commands](https://atom.io/packages/save-commands) to compile files on the fly on each save.
- 
-If you prefer a different editor, there's another way to do almost the same:
-
-* 'npm run watch' watches the source directories and recompiles after a file changes
-
-To rebuild the whole project, use npm:
-
-     npm run clean &&  npm run test-all && npm run build-zip
-
-will rebuild and test the whole project and then create a vert.x-module and a fat-jar with included vert.x
-
-To create the optimized und 'uglified' release version, try
-
-     ./build
-
-in the project root.
+As you might guess, there are a lot of libraries needed to do all the things I mentioned above. Fortunately, the build system will collect all for you.
 
 Look [[here|Build]] for notes on installing the build tools.
