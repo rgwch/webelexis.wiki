@@ -6,7 +6,7 @@ Note: With the migration to vert.x 3.0, the build process simplified quite a bit
 
 Check the Build Environment for [Mac](https://github.com/rgwch/webelexis/wiki/Build-environment:-MacOS-X-10.10), [Manjaro Linux](https://github.com/rgwch/webelexis/wiki/Build-environment:-Manjaro-Arch-Linux), or [Ubuntu/Debian](https://github.com/rgwch/webelexis/wiki/Build-environment:-Ubuntu-Debian-Linux) to install the tools needed.
 
-If you prefer a Docker image, please look [here])(https://github.com/rgwch/webelexis/wiki/Create-Docker-Image)
+If you prefer a Docker image, please look [here](https://github.com/rgwch/webelexis/wiki/Create-Docker-Image)
 
 On other systems, refer to the documentation of node.js on how to install the respective tool chain
 
