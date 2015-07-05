@@ -1,30 +1,12 @@
 ### install java
 
-     sudo apt-get install openjdk-7-jdk
-
-JDK8 is not part of Ubuntu. If you want it, you'll need to add it manually.
+Since JDK8 is at time of this writing not part of Ubuntu, you have to install it from oracle. 
 
      sudo add-apt-repository ppa:webupd8team/java
      sudo apt-get update
      sudo install oracle-java8-installer
 
 or download jdk8 from [Oracle](http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html) and install [manually](http://wiki.ubuntuusers.de/Java/Installation/Oracle_Java/Java_8)
-
-### Install vert.x
-
-Download [vert.x](http://vertx.io/downloads.html) and unzip it into any suitable directory. 
-
-add the following lines to `/home/<your name>/.profile`
-     
-     export VERTX_HOME=path-to-vertx-directory
-     export PATH=$PATH:$VERTX_HOME/bin
-     export VERTX_MODS=$VERTX_HOME/mods
-
-open the file `$VERTX_HOME/conf/langs.properties`and change the line
-
-     scala=io.vertx~lang-scala~1.0.0:org.vertx.scala.platform.impl.ScalaVerticleFactory
-            to
-     scala=io.vertx~lang-scala_2.10~1.1.0-M1:org.vertx.scala.platform.impl.ScalaVerticleFactory
 
 ### Install build tools
      
