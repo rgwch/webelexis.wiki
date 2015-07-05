@@ -11,14 +11,6 @@
     brew install git
     brew install mongo
     brew install node
+    brew install maven
 
-### Install IDE/editors as needed
-
-Eclipse [(JEE recommended)](https://www.eclipse.org/downloads/download.php?file=/technology/epp/downloads/release/luna/SR2/eclipse-jee-luna-SR2-macosx-cocoa-x86_64.tar.gz)
-
-Idea: [https://www.jetbrains.com/idea/](https://www.jetbrains.com/idea/)
- 
-Atom: [http://atom.io](http://atom.io) 
-
-Brackets: [http://brackets.io](http://brackets.io) (There is also a Jade plugin available)
 
