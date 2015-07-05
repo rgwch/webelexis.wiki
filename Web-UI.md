@@ -22,7 +22,7 @@ With KnockoutJS you produce your data in JavaScript (the "Model"), including ser
 ## Routing
 If the user clicks on the "back" button of the browser, they expect to return to a previous state. And if the user bookmarks a page, they expect to get exactly to this place, when calling the bookmark at a later time,
 Achieving this behaviour programmatically, is a bit tricky, since the browser's back button simply goes back to the previous stored URL. Therefore, a first step is, to connect URLs to program states. A commonly used technique is 'hashtag routing': The Meaning of http://www.website.com#someState is not to go to a subdirectory of the site, but to launch the application on that site in a defined state.
-There are some libraries to help with such routing (e.g. [Sammy.js](http://sammyjs.org/) or [CrossroadsJS](http://millermedeiros.github.io/crossroads.js/)). But after some looking around, I decided to hand-wire routing, similar to the concept described by [lshift](https://github.com/lshift/knockout-routing).
+There are some libraries to help with such routing (e.g. [Sammy.js](http://sammyjs.org/) or [CrossroadsJS](http://millermedeiros.github.io/crossroads.js/)). Of course, it's also possible to hand-wire such a routing system, similar to the concept described by [lshift](https://github.com/lshift/knockout-routing). 
 
 ## Layout
 It is difficult to create a layout which is equally useful for small and big screen sizes. In fact, it is quite impossible. Some designers create several layouts for several devices. Others use toolkits that provide some help with this task. Both approaches have their advantages and disadvantages. The latter needs less manpower but never matches completely to every screen. I decided to follow this path, because I'm not a talented designer. A great CSS library is [bootstrap](http://getbootstrap.com/). The designer creates 'mobile first', i.e. match smaller screen sizes, and the library helps in making better use of more screen estate. The basic principle is, to place vertical arrangements of functional blocks horizontally on wider devices. With bootstrap, each element uses between 1/12 and 12/12 of the available width, and the designer can distribute these 12/12 differently for different screens (xs, sm, md, and lg).
@@ -33,7 +33,10 @@ Some people really like writing HTML. I don't. There are too many < and > and / 
 
 There is a better (in my opinion) solution: [Jade](http://jade-lang.com). Jade is a terse, concise language and a compiler to produce plain HTML from easy readable templates. 
 
-## Collecting all the stuff
+## Putting all together
+
+While it is perfectly possible to connect KnockoutJs, Bootstrap, RequireJs, JQuery and all the other tools manually, there is a single application framework exactly for this purpose: [Durandal](http://durandaljs.com). So, the client part of Webelexis now (as of 1.0.0) is a Durandal App.
+
 As you might guess, there are a lot of libraries needed to do all the things I mentioned above. Fortunately, the build system will collect all for you.
 
 Look [[here|Build]] for notes on installing the build tools.
