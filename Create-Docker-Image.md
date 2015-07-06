@@ -10,7 +10,7 @@
 ### DIY
 
 * Create an empty directory.
-* In this directory, create a file called *DOCKERFILE* (uppercase required).
+* In this directory, create a file called *Dockerfile*.
 
 Here is the contents of that file:
 
