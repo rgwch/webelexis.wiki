@@ -5,7 +5,7 @@
 
 ### prebuilt image
 
-    docker run -t -i rgwch/webelexis-docker:1.0.0 sh
+    docker run -t -i -p 2015:2015 rgwch/webelexis-docker:1.0.0 sh
 
 ### DIY
 
