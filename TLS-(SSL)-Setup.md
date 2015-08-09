@@ -59,7 +59,7 @@ This will generate a file "csr.csr" in the current directory.
 
 The ways to do this vary greatly. Most commonly, you will enter your details in a web form, pay the price and may then upload your CSR. Sometimes you can directly enter the CSR in a web form. In this case, open the csr.csr file with a plain text editor, select all, copy, and paste it into the web form.
 
-The authority will make some checks whether you are really who you claim to are, and whether you can control the domain, you are requesting a certificate for. They will probably ask you to insert a file into the webroot or to make some specific DNS entries. So you have better your access details for the website and the domain registrar handy.
+The authority will make some checks whether you are really who you claim to are, and whether you can control the domain, you are requesting a certificate for. They will probably ask you to insert a file into the webroot or to make some specific DNS entries, or even to create a specific email account. So you have better your access details for the website and the domain registrar handy.
 
 After successful checks, they will create your certificate and let you download it.
 
@@ -71,3 +71,4 @@ Most likely, you'll get two files: A root chain of the certificate authority and
     keytool -import -alias webelexis-server -keystore keystore.jks -trustcacerts -file <filename of the site certificate>
 
 Then, make sure the keystore is, where webelexis expects it and relaunch. Try "https://&lt;sitename&gt;:2015" and the connection should work with a lock-symbol and without warnings about invalid certificates.
+
