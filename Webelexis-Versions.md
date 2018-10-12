@@ -22,7 +22,7 @@ Webelexis 2 is still here: `git checkout 2.0.6`
  
 ### Webelexis-es (2018)
 
-Well this is only a proof of concept: Connect an Aurelia App with an Elexis-Server (which will have a FHIR API). It works, but development is a bit painful for now., since only a few datatypes exist and there is no concept for bidirectional communication in FHIR. Webelexis-es is on hold. `git clone https://github.com/rgwch/webelexis-es`
+Well this is only a proof of concept: Connect an Aurelia App with an [Elexis-Server](https://github.com/elexis/elexis-server) (which will have a FHIR API). It works, but development is a bit painful for now, since only a few datatypes exist and there is no concept for bidirectional communication in FHIR. Webelexis-es is on hold. `git clone https://github.com/rgwch/webelexis-es`
 
 ### Webelexis 3 (2018)
 
