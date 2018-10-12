@@ -32,4 +32,8 @@ This is the current master.
 
 *client*: A rewrite of the Aurelia App, now based on Bootstrap instead of Material. Build System is now ŵebpack which seems to be the best-liked kid in town today.
 
+### So what about next year? When will this mess be stable?
 
+In some respect, it is. You can still use webelexis-1 and webelexis-2. The server-side Interface will never change, because it has always to stay compatible with Elexis. What changes is only the transport layer and the UI.
+
+You sure need some spirit of adventure to use webelexis, but: Well, you can (and should) use Webelexis and Elexis in parallel. And if you don't like Webelexis, you can always leave without losing anything.  
