@@ -17,3 +17,5 @@ So, the main tasks are:
  * create a user interface based on modern techniques, which should be usable with PC's as well as with mobile devices. ([[Why?|Why a web based UI]])
 
 * create a server 
+
+* define a transport concept 
